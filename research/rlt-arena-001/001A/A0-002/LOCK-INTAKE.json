@@ -1,0 +1,272 @@
+[
+  {
+    "expected_size": 3146,
+    "file": "locks/Arrow7000--reachability@d822b1c70b4a6ec858b54ee51f12b0cb30628982/lake-manifest.json",
+    "git_blob_sha1": "7dd4516eb5c6f28eadecb4645fc1806a764b611a",
+    "path": "lake-manifest.json",
+    "repo": "Arrow7000/reachability",
+    "rev": "d822b1c70b4a6ec858b54ee51f12b0cb30628982",
+    "sha256": "30cb444cc38cdfdd7f8e4128136d1a9f3c38f6bf48e45059b3e8567dba4b42fa",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 25,
+    "file": "locks/Arrow7000--reachability@d822b1c70b4a6ec858b54ee51f12b0cb30628982/lean-toolchain",
+    "git_blob_sha1": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5",
+    "path": "lean-toolchain",
+    "repo": "Arrow7000/reachability",
+    "rev": "d822b1c70b4a6ec858b54ee51f12b0cb30628982",
+    "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 473,
+    "file": "locks/cedar-policy--cedar-spec@326d93c24490c90607a3e257318e9c6a049c8116/cedar-lean/lake-manifest.json",
+    "git_blob_sha1": "57acfbe8dc48e11a4fc5004e5ede92898c03e917",
+    "path": "cedar-lean/lake-manifest.json",
+    "repo": "cedar-policy/cedar-spec",
+    "rev": "326d93c24490c90607a3e257318e9c6a049c8116",
+    "sha256": "ba12e99853cc90f538faaa0df0f867906e987606d99dc470be906aeb5e5b394a",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 25,
+    "file": "locks/cedar-policy--cedar-spec@326d93c24490c90607a3e257318e9c6a049c8116/cedar-lean/lean-toolchain",
+    "git_blob_sha1": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+    "path": "cedar-lean/lean-toolchain",
+    "repo": "cedar-policy/cedar-spec",
+    "rev": "326d93c24490c90607a3e257318e9c6a049c8116",
+    "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 25,
+    "file": "locks/cedar-policy--cedar-spec@326d93c24490c90607a3e257318e9c6a049c8116/lean-toolchain",
+    "git_blob_sha1": "2e0337de6411288f82b64921218abd0646787c20",
+    "path": "lean-toolchain",
+    "repo": "cedar-policy/cedar-spec",
+    "rev": "326d93c24490c90607a3e257318e9c6a049c8116",
+    "sha256": "d6568894ed0de8565a0fe1c418856802bba6781b73631dc8350ba26dff7265ed",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 113,
+    "file": "locks/gonercat--soulgem@31be91f38ef539481fae63c11d6402224c9e0091/lake-manifest.json",
+    "git_blob_sha1": "a8c5b157a79c6b6b44f4fb86313e60f9374a2138",
+    "path": "lake-manifest.json",
+    "repo": "gonercat/soulgem",
+    "rev": "31be91f38ef539481fae63c11d6402224c9e0091",
+    "sha256": "fe6f54f953d2bfab16603ca100137cc8736272cbf1f91a25d0b757733b8c44e3",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 29,
+    "file": "locks/gonercat--soulgem@31be91f38ef539481fae63c11d6402224c9e0091/lean-toolchain",
+    "git_blob_sha1": "9ba688c9b3a1edc3a40901371f8149ec12c36f88",
+    "path": "lean-toolchain",
+    "repo": "gonercat/soulgem",
+    "rev": "31be91f38ef539481fae63c11d6402224c9e0091",
+    "sha256": "a0c8c36b4fcee866fe5172fad3849687a771131d84950173a8d268e6e067b0b6",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 12481,
+    "file": "locks/intgrah--sokonanoda@273cf2a279ca21e1800efc2bfa458030eae07bf5/Cargo.lock",
+    "git_blob_sha1": "66f1a498c9febc6426e67e68b59951a6559c11dc",
+    "path": "Cargo.lock",
+    "repo": "intgrah/sokonanoda",
+    "rev": "273cf2a279ca21e1800efc2bfa458030eae07bf5",
+    "sha256": "5b0eda85ee12e8d225958ad6ecab9aec6cd27847f1c1d4010da86774d3f04d9d",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 2815,
+    "file": "locks/leanprover-community--mathlib4@59eeb892afd065d2c2235b764388c2ea2f47e00b/lake-manifest.json",
+    "git_blob_sha1": "6fda7be85d6df68127f937ca8e53ca1436792136",
+    "path": "lake-manifest.json",
+    "repo": "leanprover-community/mathlib4",
+    "rev": "59eeb892afd065d2c2235b764388c2ea2f47e00b",
+    "sha256": "d3835660c8c4fc3b03a7f788ed1814a0b702185e113c4177c7e0b96e0c9b2476",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 29,
+    "file": "locks/leanprover-community--mathlib4@59eeb892afd065d2c2235b764388c2ea2f47e00b/lean-toolchain",
+    "git_blob_sha1": "eca8f503b8a0fbc9a4e47973bd2051ef62eed2cc",
+    "path": "lean-toolchain",
+    "repo": "leanprover-community/mathlib4",
+    "rev": "59eeb892afd065d2c2235b764388c2ea2f47e00b",
+    "sha256": "f8b38d4ea578a44aa4be83171f7e9e737f39f10c1d22145f2e7896df3ec4032b",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 145,
+    "file": "locks/leanprover--con-leche@2605918cd2ebcb897eb357b29d3a3b7f8298a31e/lake-manifest.json",
+    "git_blob_sha1": "f86efc996c8f7ab53c26a7c26efc9fbb5c22e11b",
+    "path": "lake-manifest.json",
+    "repo": "leanprover/con-leche",
+    "rev": "2605918cd2ebcb897eb357b29d3a3b7f8298a31e",
+    "sha256": "36e38308ab8d5fd21e88911976fbd9b7b6ba6d841e91bdf71e4189a0e1772a3e",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 25,
+    "file": "locks/leanprover--con-leche@2605918cd2ebcb897eb357b29d3a3b7f8298a31e/lean-toolchain",
+    "git_blob_sha1": "27eb7cb9b55fe3ff08f63f01d77c471703db8820",
+    "path": "lean-toolchain",
+    "repo": "leanprover/con-leche",
+    "rev": "2605918cd2ebcb897eb357b29d3a3b7f8298a31e",
+    "sha256": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 145,
+    "file": "locks/leanprover--con-leche@2899d8c104009e09bc8eca475e1e6467fdf9aa24/lake-manifest.json",
+    "git_blob_sha1": "f86efc996c8f7ab53c26a7c26efc9fbb5c22e11b",
+    "path": "lake-manifest.json",
+    "repo": "leanprover/con-leche",
+    "rev": "2899d8c104009e09bc8eca475e1e6467fdf9aa24",
+    "sha256": "36e38308ab8d5fd21e88911976fbd9b7b6ba6d841e91bdf71e4189a0e1772a3e",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 25,
+    "file": "locks/leanprover--con-leche@2899d8c104009e09bc8eca475e1e6467fdf9aa24/lean-toolchain",
+    "git_blob_sha1": "27eb7cb9b55fe3ff08f63f01d77c471703db8820",
+    "path": "lean-toolchain",
+    "repo": "leanprover/con-leche",
+    "rev": "2899d8c104009e09bc8eca475e1e6467fdf9aa24",
+    "sha256": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 3147,
+    "file": "locks/leanprover--cslib@8279282593a9c0903f6632ff173309b06808747f/lake-manifest.json",
+    "git_blob_sha1": "dc7579268cfc245388e2fdaccec13c60e65016a5",
+    "path": "lake-manifest.json",
+    "repo": "leanprover/cslib",
+    "rev": "8279282593a9c0903f6632ff173309b06808747f",
+    "sha256": "f27df2c0472357ebdf5f7a4f6a8bd2c6bc36bd4f1b22515d626a2214b099916c",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 29,
+    "file": "locks/leanprover--cslib@8279282593a9c0903f6632ff173309b06808747f/lean-toolchain",
+    "git_blob_sha1": "eca8f503b8a0fbc9a4e47973bd2051ef62eed2cc",
+    "path": "lean-toolchain",
+    "repo": "leanprover/cslib",
+    "rev": "8279282593a9c0903f6632ff173309b06808747f",
+    "sha256": "f8b38d4ea578a44aa4be83171f7e9e737f39f10c1d22145f2e7896df3ec4032b",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 112,
+    "file": "locks/leanprover--doppio@83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47/kraken/f354d1e3/lake-manifest.json",
+    "git_blob_sha1": "6dfc094fef11707011ffe34c53f8c10fa67c43d8",
+    "path": "kraken/f354d1e3/lake-manifest.json",
+    "repo": "leanprover/doppio",
+    "rev": "83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47",
+    "sha256": "db51a3a80296f33075d6a48b94b66b6b66f632a085790a952edc7d79d6ca96f9",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 25,
+    "file": "locks/leanprover--doppio@83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47/kraken/f354d1e3/lean-toolchain",
+    "git_blob_sha1": "27eb7cb9b55fe3ff08f63f01d77c471703db8820",
+    "path": "kraken/f354d1e3/lean-toolchain",
+    "repo": "leanprover/doppio",
+    "rev": "83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47",
+    "sha256": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 711,
+    "file": "locks/leanprover--doppio@83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47/lake-manifest.json",
+    "git_blob_sha1": "96445b20195db47f8e1f2f7c681d755a7c465138",
+    "path": "lake-manifest.json",
+    "repo": "leanprover/doppio",
+    "rev": "83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47",
+    "sha256": "00661508114064f0c903a8ea24711206f9d3532c0c95b1c19d816877065e2218",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 25,
+    "file": "locks/leanprover--doppio@83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47/lean-toolchain",
+    "git_blob_sha1": "27eb7cb9b55fe3ff08f63f01d77c471703db8820",
+    "path": "lean-toolchain",
+    "repo": "leanprover/doppio",
+    "rev": "83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47",
+    "sha256": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 1586,
+    "file": "locks/leanprover--lean4@4b0b4e960f459d46bcc702df65fcda065cba602f/flake.lock",
+    "git_blob_sha1": "f3046deb986b87de310225a1bd5d58e0a1df63fc",
+    "path": "flake.lock",
+    "repo": "leanprover/lean4",
+    "rev": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+    "sha256": "feff26e51b6e95db45e322b6715d1db4726706856dd037eb068bed1a7cc792bf",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 21,
+    "file": "locks/leanprover--lean4@4b0b4e960f459d46bcc702df65fcda065cba602f/lean-toolchain",
+    "git_blob_sha1": "83c5d0ac9283bf4c9c302b0884fe7980ee1c1320",
+    "path": "lean-toolchain",
+    "repo": "leanprover/lean4",
+    "rev": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+    "sha256": "f2b21527ab474ed073d8da57aa075e92dc809951251d67d527abd2957e7061c4",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 3810,
+    "file": "locks/openai--NavierStokesAndEuler@f9e8bc5b38b6e212696e8a30e3e91517af887bbd/lake-manifest.json",
+    "git_blob_sha1": "f07a8454cb6200d90bcc4371bc9965e9f8f46c7d",
+    "path": "lake-manifest.json",
+    "repo": "openai/NavierStokesAndEuler",
+    "rev": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+    "sha256": "5ec1dc8e009008d0efb9601cd38f6ba54e753fd538b0e5f8c3e6c5ec72ee1e09",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 29,
+    "file": "locks/openai--NavierStokesAndEuler@f9e8bc5b38b6e212696e8a30e3e91517af887bbd/lean-toolchain",
+    "git_blob_sha1": "b814d987e0c93cb99938be934d9b277778495ba1",
+    "path": "lean-toolchain",
+    "repo": "openai/NavierStokesAndEuler",
+    "rev": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+    "sha256": "8190e75a201741065fe508b28955dd64dd72d090babe5f70ce6848879d68ae88",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 4312,
+    "file": "locks/zksecurity--leap@a21634ceae28f243e55c3d7245620016b5c67509/kernel/Cargo.lock",
+    "git_blob_sha1": "7beb8cdb5f7cc0c5d5ba4007653cd80cd1f1c746",
+    "path": "kernel/Cargo.lock",
+    "repo": "zksecurity/leap",
+    "rev": "a21634ceae28f243e55c3d7245620016b5c67509",
+    "sha256": "90f8feb81238013b9055f56560766f0cc97b1a77032d1c3fb232d3437a0e2471",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 29,
+    "file": "locks/zksecurity--leap@a21634ceae28f243e55c3d7245620016b5c67509/kernel/tests/fixtures/lean-toolchain",
+    "git_blob_sha1": "eca8f503b8a0fbc9a4e47973bd2051ef62eed2cc",
+    "path": "kernel/tests/fixtures/lean-toolchain",
+    "repo": "zksecurity/leap",
+    "rev": "a21634ceae28f243e55c3d7245620016b5c67509",
+    "sha256": "f8b38d4ea578a44aa4be83171f7e9e737f39f10c1d22145f2e7896df3ec4032b",
+    "status": "VERIFIED_BYTES"
+  },
+  {
+    "expected_size": 312,
+    "file": "locks/zksecurity--leap@a21634ceae28f243e55c3d7245620016b5c67509/leap/rust-toolchain.toml",
+    "git_blob_sha1": "b381276ec0a8089e9da22fed66fc31ed11ed5d41",
+    "path": "leap/rust-toolchain.toml",
+    "repo": "zksecurity/leap",
+    "rev": "a21634ceae28f243e55c3d7245620016b5c67509",
+    "sha256": "54abb4680866d0e76326704593f5193934690aa3c0194e7551b2edb1739fa807",
+    "status": "VERIFIED_BYTES"
+  }
+]

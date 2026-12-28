@@ -1,0 +1,2498 @@
+[
+  {
+    "name": "corner-cases/nested-arg-under-var-head",
+    "expected": "either",
+    "size": 11593,
+    "sha256": "c51e1cb0a60fbfcfb1d80f4de6a5e6d8e911364f219aa8b3f2da975ae35ac701",
+    "status": "MISSING_GENERATED_BYTES",
+    "yaml_file": "tests/corner-cases/nested-arg-under-var-head.yaml"
+  },
+  {
+    "name": "corner-cases/nested-duplicate-aux",
+    "expected": "either",
+    "size": 42126,
+    "sha256": "832ada1b63262ec94e74831592ed8de7d874f05c0ae29bae4fe29b3bfb0c38c7",
+    "status": "MISSING_GENERATED_BYTES",
+    "yaml_file": "tests/corner-cases/nested-duplicate-aux.yaml"
+  },
+  {
+    "name": "corner-cases/nested-nonuniform-param",
+    "expected": "either",
+    "size": 9710,
+    "sha256": "5bb9ae379dc03474f5bb111b1688c272ca56851e8040ea7d95f19ba18ea19ecb",
+    "status": "MISSING_GENERATED_BYTES",
+    "yaml_file": "tests/corner-cases/nested-nonuniform-param.yaml"
+  },
+  {
+    "name": "corner-cases/nested-redex-aux",
+    "expected": "either",
+    "size": 44564,
+    "sha256": "0306e767ff739cd2ba5f06a773aceb7565242ba2f0927ea09b38e1f503300ba3",
+    "status": "MISSING_GENERATED_BYTES",
+    "yaml_file": "tests/corner-cases/nested-redex-aux.yaml"
+  },
+  {
+    "name": "corner-cases/vanishing-occurrence",
+    "expected": "either",
+    "size": 7602,
+    "sha256": "ec68384ce3122ebac0b86954854fff279ab36c1dd8ea3bcb719d62fa685eb98b",
+    "status": "MISSING_GENERATED_BYTES",
+    "yaml_file": "tests/corner-cases/vanishing-occurrence.yaml"
+  },
+  {
+    "name": "renovation/001_ImpTrue",
+    "expected": "accept",
+    "size": 1402,
+    "sha256": "01445d982d9429345f8fd3c3d991500332a8295725fba31f2c7d9ca4d67256b6",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/002_ImpExists",
+    "expected": "accept",
+    "size": 2959,
+    "sha256": "8b1892f8731bd0177b402739ac1929ca2179cefd4f1b2705f4c28b89ef292301",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/003_PredExists",
+    "expected": "reject",
+    "size": 2961,
+    "sha256": "5a01eed93cf8abdd825a810baf11833dece64a505a7e4a5647aa6abba648fd4a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/004_ImpAnySort",
+    "expected": "accept",
+    "size": 2114,
+    "sha256": "2146e474ef65f430e85540e2419b9b944d2bf3cc30f13d569bdc038386cd5668",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/005_PredAnySort",
+    "expected": "reject",
+    "size": 2116,
+    "sha256": "89fb3bd94557f85b65db27238cda93293795b1bce60d70d67a481629fa8a6aa7",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/006_PredAnd",
+    "expected": "accept",
+    "size": 2615,
+    "sha256": "ef8695981806f11d5173602c0ca08ea95bcc30648bd6608cc2ccf948714c7d1e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/007_ImpType",
+    "expected": "reject",
+    "size": 1771,
+    "sha256": "bccf4497a5916acb2683719fa941b6808151129101ecf974a0cfcf6b332ccd1d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/008_ImpSort",
+    "expected": "reject",
+    "size": 1473,
+    "sha256": "18e970bf2f83a21f11193bed1a0a4405baf3e2f59e81c81c0e4fdc03a9eb55fd",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/009_ImpFalseLarge",
+    "expected": "reject",
+    "size": 1158,
+    "sha256": "83be447846f09463606771ceaf89abde6a54a7a499498be8602a2a8bed0dedc9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/010_ImpAndProj",
+    "expected": "reject",
+    "size": 2616,
+    "sha256": "9c3fdb540c905318a6cb90a43937aa334c63da4dc0d5fab55e0222182aa3bd06",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/011_ImpMutB",
+    "expected": "accept",
+    "size": 2843,
+    "sha256": "a22db95d5c88b1e6bedb0a554b8533eaaa846fa2ad4d8937a6f1928de6e57393",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/012_PredMutB",
+    "expected": "reject",
+    "size": 2846,
+    "sha256": "ad77272ef6d9a7ad9746307bf3f5958302d8e44245f63a6c4194633687bccdd5",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/013_LBool",
+    "expected": "accept",
+    "size": 2264,
+    "sha256": "cc8ab446e4a76a1788954f6237bc39988033366cac0291d4d6578c07df5ee056",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/014_SBool",
+    "expected": "accept",
+    "size": 1735,
+    "sha256": "09491edbe244d480b4f1d45f649ed36dd7d1419cb574c6d3cadc190d716096f5",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/015_SBoolLargeRec",
+    "expected": "reject",
+    "size": 2273,
+    "sha256": "97c7eb06d86c6aa95e8ac6ced995a11fffd193b3c30bdb9bc6f1274f157d7954",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/016_SBoolRules",
+    "expected": "reject",
+    "size": 2215,
+    "sha256": "e76b50c12eb37b9bfdf7c7ae902f04da87b168258ad40bc2625147641c6e39a9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/017_lBoolElim",
+    "expected": "accept",
+    "size": 11416,
+    "sha256": "b0a37b50dfbe3b16bf63d8778029439a5f876f8b489c55a191b4e4463753327f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/018_LOr",
+    "expected": "reject",
+    "size": 4233,
+    "sha256": "ddb3116718ba7c54206d3753b3c51846f4c0c4a2ac37ec590e411cb1f2e43e32",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/019_SOr",
+    "expected": "accept",
+    "size": 3185,
+    "sha256": "64f06777f0e36c43a9e71dcbdc0765931b0a8c83acfcba4b1e713adaefb2e82b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/020_LFalse",
+    "expected": "accept",
+    "size": 1152,
+    "sha256": "eab4a348c9f2aabb1786adf610419a7011cd40db7e9593ad1fd0a68b9038332a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/021_LTrueK",
+    "expected": "accept",
+    "size": 1642,
+    "sha256": "ce62e747d2a93abbfc99104b1d37f029dec2521b5cc143f05504fbc28067d37d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/022_LTrueEta",
+    "expected": "accept",
+    "size": 1644,
+    "sha256": "533125f0196f8c36fcedea28557f8c1dad051b69fb41cc5ec68eaf7f4f208667",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/023_LTrueNone",
+    "expected": "reject",
+    "size": 1647,
+    "sha256": "3ab484264d40835f8ec302f67f47808dd43303379346909e384dfd07bb908dc9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/024_LAnd",
+    "expected": "accept",
+    "size": 3203,
+    "sha256": "0739a6594f149137d2c62cb1f7f2fdbcea0e8876f2945d49a87081bd79f589dc",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/025_LAndNoEta",
+    "expected": "reject",
+    "size": 3209,
+    "sha256": "416a6f0b4822164e882f04417e421335fb4c948e7b9f3f7cdab3e9d09e0a5ddb",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/026_LRec",
+    "expected": "reject",
+    "size": 2266,
+    "sha256": "0cf041eb8525210d09ed717dc305b2fe9a60e7fbe6c3a1dd2fccaec286ae9266",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/027_LAcc",
+    "expected": "reject",
+    "size": 5786,
+    "sha256": "adcaede09c93af480d35bc86a38915ac607800b677cd14ece1cfbf8dde9a80b0",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/028_SAcc",
+    "expected": "accept",
+    "size": 4520,
+    "sha256": "c95207bdcc87fc0d5ccae22cd5631482efc8eda9cc301ab89438bbb1f789c517",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/029_LMutFalseB",
+    "expected": "reject",
+    "size": 2114,
+    "sha256": "07ad3ef8a433671faf94b652cf27d3a2abcf2f94df41c36f402949e8cd133060",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/030_LMutB",
+    "expected": "accept",
+    "size": 5883,
+    "sha256": "58baa872714cb2c61c2e3b154d7b13456b0f74907a3a56983b1232c4be90cb8a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/031_LMixB",
+    "expected": "reject",
+    "size": 5884,
+    "sha256": "93778f8407964323744a7c89b2286061dab5bc48c11dd831c7fa527277e521b9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/032_LPolyTwo",
+    "expected": "reject",
+    "size": 2352,
+    "sha256": "96bb33fe3ef1b7d9101f8b491fd4e29c8684883306b73df8e79b01e53856af3a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/033_SPolyTwo",
+    "expected": "accept",
+    "size": 1816,
+    "sha256": "089746d030bd5a3b7229697a4dd78d3f48d06eca7c20af71114b2f69971829b3",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/034_LPolyMax",
+    "expected": "accept",
+    "size": 2391,
+    "sha256": "23604f111bfd8c66dc9f871c52697c9e71767762d7178b80a64419fdd5b6f3c4",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/035_LPolySucc",
+    "expected": "accept",
+    "size": 2371,
+    "sha256": "53f632c537e1b44212061c59c1468dbaa5a7d987190114c515be7b324ec31a6b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/036_LPolyUnit",
+    "expected": "accept",
+    "size": 1699,
+    "sha256": "1a84a99e5238b63133e6fb436d7127e43814a32319fb8fc2a91668c773f3c339",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/037_LNameV",
+    "expected": "accept",
+    "size": 2186,
+    "sha256": "2f4903a823f23adf0b32828f65c5d694338086842cbea39c23b9565c61ede87a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/038_LNameU",
+    "expected": "accept",
+    "size": 2188,
+    "sha256": "f5e2e397c9520af35825dba670a27587913b0d919a8f8bbfe44458b9901c53d2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/039_LNameU1",
+    "expected": "accept",
+    "size": 2731,
+    "sha256": "b2b7ea229cc377f00117a2b788bf5ee7d1b1b6a1717d9af8613ab2c1af2bd549",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/040_KEq",
+    "expected": "accept",
+    "size": 3261,
+    "sha256": "6c88c7e327d7e9b5ac5fe5cae06f9c297124150f2508dcbae194f485503f675e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/041_kEqK",
+    "expected": "accept",
+    "size": 14156,
+    "sha256": "45ba3c3fe79d9d96948ee0d58e2a921a0607098af2e99e3f24fb058a7cafd14a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/042_SEq",
+    "expected": "accept",
+    "size": 2872,
+    "sha256": "83eee44169c3a3d19f718cd92e5bc00699454b0cfa9e680988eb5c4cb98a4337",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/043_LEqNoK",
+    "expected": "reject",
+    "size": 3266,
+    "sha256": "63b9926c867fbfdf91eb0b94632e2f6efa8c963f048f3fb5a50680aaa28f08eb",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/044_KTrue",
+    "expected": "accept",
+    "size": 1399,
+    "sha256": "cb59c27843c67e8728808a7c69d76b82d50a1387e3657d678d0652c5f42e986a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/045_KType",
+    "expected": "reject",
+    "size": 1659,
+    "sha256": "99323ffd6a3510d7029bd53e2d67d1a5df390086ccb81237fda23088e5ede56e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/046_KSort",
+    "expected": "reject",
+    "size": 1478,
+    "sha256": "b6fd73f9e67504dac96eb055a9d4fb34e156d864c892a520ff3bdcc3a71b5a79",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/047_KTwo",
+    "expected": "reject",
+    "size": 1729,
+    "sha256": "5d83d033c0b33c5830be93f142c430abe696dfdf853ee81eb52ac81a82d767e9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/048_KEmpty",
+    "expected": "reject",
+    "size": 1078,
+    "sha256": "d7ebf15590c95f267f8bb8790b21fa7225c2e5808d688882cca1be478bdcda04",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/049_KField",
+    "expected": "reject",
+    "size": 2029,
+    "sha256": "4a2496ddbf102c75b1e2ca0817c005a6b955a1c6d649aeae3c3be0403173c027",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/050_KIndexField",
+    "expected": "reject",
+    "size": 2258,
+    "sha256": "805b727b264a2ea21328e4495ef16d0cc21e43e6310b350613da2d48e96b033d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/051_KMutFirstB",
+    "expected": "reject",
+    "size": 2848,
+    "sha256": "e31a4f834b471d25d62b16529c1680ff79940eedab38a0d84ccdec06da258e09",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/052_KMutSecondB",
+    "expected": "reject",
+    "size": 2852,
+    "sha256": "9c1ee94851f1ab61e53867233ad8a445a79fcbc0ba70ededfdb9af1a70f20bee",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/053_KRecNotK",
+    "expected": "reject",
+    "size": 1403,
+    "sha256": "dfd5baf3a18feaa4f84c4c0041bcabf418ee0d44ec0da4904ef8972be67fead3",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/054_KRecK",
+    "expected": "reject",
+    "size": 1400,
+    "sha256": "59dce5fab48f5ce46ec064eb1944775f0569905036eeb5a4a3703a07b55149d7",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/055_PPair",
+    "expected": "accept",
+    "size": 6835,
+    "sha256": "fd747ea2644acccd991739af3c5fa3d29be822660e9a63b92cf4fc37a4a7efe8",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/056_pPairFst",
+    "expected": "accept",
+    "size": 7369,
+    "sha256": "86261d10befc7b4d0c902490a7ffad44b3cb5b2f1f97ab304997449f5b139aeb",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/057_PNoProj",
+    "expected": "accept",
+    "size": 6839,
+    "sha256": "44cdc8dbbd32c11aa03d5abf8447f5b1aae12fcaa6b5e6596953686cf51286da",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/058_pNoProjFst",
+    "expected": "reject",
+    "size": 7375,
+    "sha256": "295f00b761d30725faa5f0abc7a1be813aaed1aa1654d11c0b8ca6e3c144663a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/059_PTwoCtors",
+    "expected": "reject",
+    "size": 5168,
+    "sha256": "2891ba5206043cada4c594fed0244e5a16b5b86ccc8f9f42a0ced0e48de2bbf2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/060_PNoCtors",
+    "expected": "reject",
+    "size": 1171,
+    "sha256": "9811a6a0e42bc7e3cc5a8478fe1df70face817b240e1da2de4769c14d01a5334",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/061_PIndexed",
+    "expected": "reject",
+    "size": 6996,
+    "sha256": "9c8092298a3c67a6028b6498281c5a9f00cf75af5937545a942db8e6b4f9cb3e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/062_lAndLeft",
+    "expected": "accept",
+    "size": 4020,
+    "sha256": "ad8643061c045766bd351d93843a85f5402ac52cf4ea7ac611a4983e045daf3c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/063_ImpAnd",
+    "expected": "accept",
+    "size": 2613,
+    "sha256": "99d14fb562e5accde157addbcb0706984002124ba6b340e69f5274498cb204a4",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/064_impAndLeft",
+    "expected": "reject",
+    "size": 3432,
+    "sha256": "9c6b466a1383b351cceffe6d655b1d8020f21ad0fba9476c0cd93fc978d7b227",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/065_impExistsWit",
+    "expected": "reject",
+    "size": 6220,
+    "sha256": "1e1419812546db8bfa5b93c39e753d3bfb2bc8ce5397846a9bba447e83145245",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/066_PBox",
+    "expected": "accept",
+    "size": 2457,
+    "sha256": "fbc2b92978e882fce5d10ee59924590770ccb49d4fc160aa255b29e109c50390",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/067_pBoxGet",
+    "expected": "accept",
+    "size": 3165,
+    "sha256": "dc710ddb13833cd9f2510acfe628fc371747236c0a7f02db3c9446d865039a31",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/068_PAndNoEta",
+    "expected": "accept",
+    "size": 2616,
+    "sha256": "862d385b13388ab11dfb0ee18ab3d16b261507d85a6da08ec83f06ef85523b8c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/069_pAndNoEtaRight",
+    "expected": "accept",
+    "size": 3439,
+    "sha256": "0f79545a71595a55f4c396d9977844de66d83e5b7b05cfb2ec2fe56ea14a2255",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/070_pPairEta",
+    "expected": "accept",
+    "size": 10508,
+    "sha256": "afcb02caf659f96d8f1251345bacccc3a0c3749844e038de4c3196a91da4a9e6",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/071_pBoxEta",
+    "expected": "accept",
+    "size": 6142,
+    "sha256": "0a2690cdbdc1b6347d273526ced9cf86cd28fef3930e73a5933d418f5abd54a4",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/072_NEPair",
+    "expected": "accept",
+    "size": 6837,
+    "sha256": "eaa34fddebed680016201d99e91608bd3cb0014074928e879355257284f0e60b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/073_nEPairEta",
+    "expected": "reject",
+    "size": 10511,
+    "sha256": "f09062631db8ca5b6f4dfb63cfbc77edbc5d28c971752f0b96640e70eba5bb12",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/074_ENoProj",
+    "expected": "reject",
+    "size": 4563,
+    "sha256": "023402a15509d23ca15fbe7f965d05d9630b64e40acc4d413dee0f307f9c1108",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/075_ERec",
+    "expected": "reject",
+    "size": 5297,
+    "sha256": "9cb08331f814245ed22c686a738cfb509539e2c627a0873f62c16e61dbd22ed9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/076_PRec",
+    "expected": "accept",
+    "size": 5637,
+    "sha256": "0afa2b79f4a680adc0b3618ec8742fa9b4a1c042aa0855d63698061f5c6c52bf",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/077_EUnit",
+    "expected": "accept",
+    "size": 1653,
+    "sha256": "fa0f3df3f0521811fdf757a79aca4a813fcdaac22912f6f849a29a22b858b736",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/078_eUnitEq",
+    "expected": "accept",
+    "size": 5346,
+    "sha256": "42c36b39fa00dda80ba3da1c441174a314cbeec0bf80bf060128884e001929d2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/079_eUnitMk",
+    "expected": "accept",
+    "size": 5164,
+    "sha256": "4c4cb59187b72a557a0fec8225e46d8adf504eb0fd8c599568295406d2656bef",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/080_NEUnit",
+    "expected": "accept",
+    "size": 1655,
+    "sha256": "b46991d46336e45c3e22057b19a7e90757109de114fcd39e6d6e44094a302dd3",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/081_nEUnitEq",
+    "expected": "reject",
+    "size": 5349,
+    "sha256": "4d410616223916b464ecd29176070cbe90703c2da8230cdc4566c18765cb401c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/082_nEUnitMk",
+    "expected": "reject",
+    "size": 5167,
+    "sha256": "bc1b5a5daf5d22fc9920e9d232cea5f943487d11e245c807aed75a6b5577c09d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/083_NPUnit",
+    "expected": "accept",
+    "size": 1656,
+    "sha256": "85b0488fc7d1b2be00f0863bfaf5e8d571089a5d4242b48d2cd20583d8f4124e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/084_nPUnitEq",
+    "expected": "reject",
+    "size": 5350,
+    "sha256": "1e08666a88fb840e11c84b44fc82d166bc75cec042d0d5f3be85cae0b3d90f30",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/085_MaybeProp",
+    "expected": "accept",
+    "size": 8217,
+    "sha256": "a29bb92e8b17421022853ae930ee4fd84af8e1deb5e80164c251ef42814f6cd8",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/086_projMaybeProp",
+    "expected": "accept",
+    "size": 8601,
+    "sha256": "61ea861bf8c084d4259801d0ff3bad9cd672fa8ba834b0f589dd5f446c2ea23b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/087_projMaybePropPast",
+    "expected": "accept",
+    "size": 8606,
+    "sha256": "f7e1c5aebee62136a2865cdd4ea97454c0ba5a3188895f5edf62db6b67f00146",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/088_MaybePropBox",
+    "expected": "accept",
+    "size": 2512,
+    "sha256": "4fc888be2c76672d4b468de33f4297298e10e93c8413d51bce049e5bc259c293",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/089_maybePropBoxGet",
+    "expected": "accept",
+    "size": 3699,
+    "sha256": "80b9da8ef37d2fccf8bc66f445b415521d86ca3affd1f3f60c9b6fece6fb5695",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/090_MaybePropBoxNoEta",
+    "expected": "reject",
+    "size": 2518,
+    "sha256": "27b0ffef0c206b53d30f3311fffaeef0818b77192441f77d6fffccd7a8ca8593",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/091_andMajorEta",
+    "expected": "accept",
+    "size": 9768,
+    "sha256": "b2817a39f8753340da213ec104084abf60eace64040ff68cc2bca91910c093cf",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/092_andMajorNoWhnf",
+    "expected": "accept",
+    "size": 24978,
+    "sha256": "4512170d3db1650a11f27be91fcada569a621f6bbb02f6c143bb868a0aa89011",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/093_pPairMajorEta",
+    "expected": "accept",
+    "size": 11509,
+    "sha256": "ed1d8c56b2cedaf6391aa8e8f66df4263d5ebded112937e62a40c6b4652ee88a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/094_nEPairMajorEta",
+    "expected": "reject",
+    "size": 11512,
+    "sha256": "4da900eb208906ef898a4ab99dfc946cb933c034515ca6eb25f8ef3d005a13bf",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/095_andMajorEtaIota",
+    "expected": "accept",
+    "size": 9733,
+    "sha256": "9af09f6a53639cf8216f9ad9c8dd0203759e0a64a47a36c3e0815f828cf15fcf",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/096_PSigmaLike",
+    "expected": "accept",
+    "size": 3747,
+    "sha256": "2a2940b18bf9524f6f83e3b2d8f24bba3cceb66a7e778dfdbfac7288b87e7d7d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/097_pSigmaLikePropMajorEta",
+    "expected": "accept",
+    "size": 8835,
+    "sha256": "2989e0601a96ec412c5d09111af5d5dcbc3d4a9674c7ee4bd5d2af139c0f3720",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/098_pSigmaLikeTypeMajorEta",
+    "expected": "accept",
+    "size": 8835,
+    "sha256": "b67177e93f0818b40b942f05eea013165a1826975169fafa659dba9515e95e18",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/099_NTree",
+    "expected": "accept",
+    "size": 9486,
+    "sha256": "a1367eca7348cc98708089fd18d304f2ae3a999aa497b9c89c58dc42eab1f369",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/100_NTreeSmall",
+    "expected": "accept",
+    "size": 7265,
+    "sha256": "93e61c8f7924c18362ddfa0c305293474e19edf661ff4dc9b0ab2ca2d85a3221",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/101_NBTree",
+    "expected": "accept",
+    "size": 7480,
+    "sha256": "7863a12862af69e1f121feb16dec3bd90e6041fe3097d3b47abb9f13cc8ee731",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/102_NBProj",
+    "expected": "accept",
+    "size": 9305,
+    "sha256": "1609107bd82571c09453144456d7cd10a4146f564a83f627899d592af6964caf",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/103_NBEta",
+    "expected": "reject",
+    "size": 9303,
+    "sha256": "5065d8b966ec799d278341938887890162687d5c96c3e9c657c1d3a7b5558d30",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/104_NPTree",
+    "expected": "accept",
+    "size": 5599,
+    "sha256": "f20195673bcd9b213c49694edb993e861cdfb1f670d6deb6bd0c53e6d0be7336",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/105_NPImpTree",
+    "expected": "either",
+    "size": 5601,
+    "sha256": "c8fb55f10aea1019213afd0fc03d485d2738216f69a570d2ab72543dd5ff92a3",
+    "status": "MISSING_GENERATED_BYTES",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/106_levelImaxRightOne",
+    "expected": "accept",
+    "size": 496,
+    "sha256": "7591dcf307c0e8ef9c75f8e2fd756d748c0e32bf672cad75cead23944709c03c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/107_levelImaxRightSucc",
+    "expected": "accept",
+    "size": 553,
+    "sha256": "47a2878b3800bc818ab1418d257f01ba8338c4426eacfbcc7ec9115a6b20e4b4",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/108_levelImaxRightMaxSucc",
+    "expected": "accept",
+    "size": 633,
+    "sha256": "d01dd64c38aad986f1038e6b4b903f2858d1c2af798a18420b8bf78e163f63da",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/109_levelImaxAbsorbRight",
+    "expected": "accept",
+    "size": 538,
+    "sha256": "97f5d0f2f73175e8f0e6696da70a0b4f12624f25c19703d3fc73ecff01b62aba",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/110_levelImaxAbsorbLeft",
+    "expected": "accept",
+    "size": 537,
+    "sha256": "30ad6d7a98e8a94307747d7ccdb7f1ae9bd128552067f34edd32774dfa07df69",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/111_levelImaxSameRight",
+    "expected": "accept",
+    "size": 536,
+    "sha256": "ed54d927791933660c734107946725cc988be807a922f0e54f1b8c34aabab6d5",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/112_levelImaxTwice",
+    "expected": "accept",
+    "size": 532,
+    "sha256": "e9037232bbd5d7bcdd443e8d13a17a99f4ad321be86a34f39e3bd5477941f2ee",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/113_levelImaxDistribLeft",
+    "expected": "accept",
+    "size": 658,
+    "sha256": "6a8a9a14bdf432f958f2c5e3483fa3f91ca85e85de8e00ebdf85b7f13a3617d6",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/114_levelImaxDistribRight",
+    "expected": "accept",
+    "size": 659,
+    "sha256": "ce5b21359f0e6c72f61587b249a187a2099522e2bb6c5306f9aa1d830e845173",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/115_levelImaxNested",
+    "expected": "accept",
+    "size": 632,
+    "sha256": "306ff95a1878da9c01d46a95d2cb2bcc40795833fddac67771f484a3624b1e56",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/116_levelImaxLeMax",
+    "expected": "accept",
+    "size": 2193,
+    "sha256": "252cfe4d36945903e3e3fd888fb1da370447491af2c4ba68b4c1332e481ab8b8",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/117_levelImaxIsNotMax",
+    "expected": "reject",
+    "size": 534,
+    "sha256": "82234e9baa52af5843d73e9e223aaba968171fcbd39e8d76f95c066c7ed2f7f1",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/118_levelImaxNotComm",
+    "expected": "reject",
+    "size": 534,
+    "sha256": "853871005f44e3d8c33943641edfef63f2cc5daa329b886efa1f0ab907ca05ba",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/119_levelImaxNotAssoc",
+    "expected": "reject",
+    "size": 635,
+    "sha256": "d3c186b81d5ec92b922fd0a4b4a646f70b9c8a17bcb131643a658a60ff9413ca",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/120_levelMaxImaxNotAbsorb",
+    "expected": "reject",
+    "size": 559,
+    "sha256": "71c9ac861ab4c83793c0c079653ca730d917f04ef1b950d7d4ed435a2d75e19f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/121_levelImaxNotRight",
+    "expected": "reject",
+    "size": 513,
+    "sha256": "d7a1c00fc4afe22f3caafa3e7fc2fc6c0f9ad924e44e12aee214dfaf927e521f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/122_levelImaxNotGeLeft",
+    "expected": "reject",
+    "size": 2176,
+    "sha256": "60084cf567fa7d34a91ebe249653321edf5803448a168f79e9edcc325997fa97",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/123_levelImaxSuccSelfMaxOne",
+    "expected": "accept",
+    "size": 520,
+    "sha256": "a3bf838906bc2835ac634a349ca5acdbcbb07e0fa7a575a45e809bf2f273bde1",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/124_levelBasPair",
+    "expected": "accept",
+    "size": 530,
+    "sha256": "6869d87e6ce006b842892deb2096aae0f1b3f3f0b5144ccd13117ca2756e0f49",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/125_levelBasPairLe",
+    "expected": "accept",
+    "size": 2183,
+    "sha256": "3e2b7788bcdbf16520f43fdb45098dd092d4e1d6f447b8051e510766a1e091fa",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/126_levelImaxSuccSelfNot",
+    "expected": "reject",
+    "size": 478,
+    "sha256": "e8327b0b2c2b3c6c279f55d0b6d6f732e4c3b5ae6d7166d5ea1a4a90decb23a1",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/127_levelBasPairOffByOne",
+    "expected": "reject",
+    "size": 517,
+    "sha256": "215e22e03f4824e7c08b83f8cfbf9375f0f6d2957e2b714afe1cd80a1c73c20c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/128_unitLikePi",
+    "expected": "accept",
+    "size": 5918,
+    "sha256": "daa32cdabcf0b04942a88c35fd3d45a18e358dcf7e17e721b9ad7672bc4977b2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/129_unitLikeStruct",
+    "expected": "accept",
+    "size": 7103,
+    "sha256": "2550244063f1978bce5e71f862e6535370bc87dac61a108d3afca8784cf51e8e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/130_unitLikeProofField",
+    "expected": "accept",
+    "size": 6883,
+    "sha256": "f84e83566a52aa4688545816a011cb8cb250f332fab6ece2c96bc56bcea353b0",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/131_unitLikeNested",
+    "expected": "accept",
+    "size": 16941,
+    "sha256": "78e98ac75211fe403af2a01f67d94bb819d2f37a3bd5f81a0af5c701af6df0a2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/132_notUnitLikeStruct",
+    "expected": "reject",
+    "size": 7594,
+    "sha256": "6979b6d9e50d24974707e7447d4961026beead61d0e63867cc9fc83f33effa63",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/133_notUnitLikePi",
+    "expected": "reject",
+    "size": 6336,
+    "sha256": "058d405d4e7eb49863a6da1ef7fd8a942bba6e12a495d6c257a43756b2cc4384",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/134_UnitFieldNoEta",
+    "expected": "accept",
+    "size": 3526,
+    "sha256": "204ebceae10f2cf5a6753b4e89a050c21bbf481ad3df8bc6e42f685b9078889f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/135_notUnitLikeNoEta",
+    "expected": "reject",
+    "size": 7111,
+    "sha256": "8e8ea44506c87de9846e7e9f056e70aff2aea58afa5c69504e462bac77b9ee8b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/136_etaCtor",
+    "expected": "accept",
+    "size": 9497,
+    "sha256": "8acc0fe82fd21289ad9b3678edcefc3ec25aca4430cbef48142fa2b3a3cf6255",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/137_etaRecStruct",
+    "expected": "accept",
+    "size": 9938,
+    "sha256": "e81fc789b4747f6304a4cee5a7cd4ffdd87ba663a39ba43e80ceba808503c2d3",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/138_etaRuleK",
+    "expected": "accept",
+    "size": 6745,
+    "sha256": "764de291a6b56f9f4991794a0ee7a85ffc14ee9ee0ed6de0d33df30cf7bb8f4f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/139_CtorNoEtaT",
+    "expected": "accept",
+    "size": 5565,
+    "sha256": "3f32bf24952cce6543b1bcf4e7523270c5b4080ca04265506a0282af643105a8",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/140_etaCtorNoEta",
+    "expected": "reject",
+    "size": 9099,
+    "sha256": "41e3da8075882bca20ee9a9ddc5e8148f409df4aade522026153125f85c126da",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/141_etaRecNoEta",
+    "expected": "reject",
+    "size": 10990,
+    "sha256": "1e477351e1f3fa40809ae4d3f6840572fd0a4621e37efaad0c99c87ace5016d0",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/142_quotOfPropIsType",
+    "expected": "accept",
+    "size": 8131,
+    "sha256": "b9d462f8a2aa2c461bab3dcc9e3b8ae8084a6125fab099308d1d1e690879a07a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/143_quotOfPropNoProofIrrel",
+    "expected": "reject",
+    "size": 8722,
+    "sha256": "99cbd85720a9a4de4da65c297f30ffeb54f2e830c5a3eb7d43b456780eea07f2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/144_quotLiftNoProofIrrel",
+    "expected": "reject",
+    "size": 8962,
+    "sha256": "2563a37e66dcabe58f4ba2531f19885a5b22af74ca9ab9dcc3a46222ed03fabd",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/145_quotLiftDefNoProofIrrel",
+    "expected": "reject",
+    "size": 10203,
+    "sha256": "913dc614ddbdbfff61b8725bea9d76d7e17f120f36df84f60198362ed51e3d03",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/146_quotLiftMk",
+    "expected": "accept",
+    "size": 9373,
+    "sha256": "02cc8218c86b198156399f80f05279b730a98b115651aac70ec8dcae5c74c89c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/147_quotLiftTrans",
+    "expected": "reject",
+    "size": 8801,
+    "sha256": "f8ae7c704089615e5fc2085176788e75ba0cb3d4f7c65b6fd5ef2514891bc32c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/148_byteArraySize",
+    "expected": "accept",
+    "size": 470813,
+    "sha256": "16a124b169eceabcd6b41172eb09a49647da6183b8c4880645e209b9523727f7",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/149_byteArraySizeEmpty",
+    "expected": "accept",
+    "size": 470665,
+    "sha256": "3c9ab769be0e5a176362e8da87c157836e2310e3d5646e371f7ca1f09f3c605c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/150_byteArrayGet",
+    "expected": "accept",
+    "size": 471058,
+    "sha256": "c2cf143dcf3ce900c5c04e6ff0673a3cca3d19848124b7f69e957b7d4bbcc3d5",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/151_byteArrayGetHex",
+    "expected": "accept",
+    "size": 471211,
+    "sha256": "64254fc57b7f6d52975c04456f00b29387500f25d0bb22c90c6983360e6d7d73",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/152_byteArrayGetOutOfBounds",
+    "expected": "accept",
+    "size": 471068,
+    "sha256": "c29b6908884d7328590d78856455e0235eb3fc434f9d76df4115df2b5da9fdb9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/153_byteArraySizeWrong",
+    "expected": "reject",
+    "size": 470818,
+    "sha256": "0c2309f0a2b4b6c52a9e091e5bc96f320d716514625f608cd1fec52140451733",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/154_byteArrayGetWrong",
+    "expected": "reject",
+    "size": 471063,
+    "sha256": "619fa1a42cb3e48000bb5d1362303d7d09e1646e71022e575fa7988b0b9f3a39",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/155_byteArrayGetOutOfBoundsWrong",
+    "expected": "reject",
+    "size": 471221,
+    "sha256": "948dac1683c465999825e2fe22fcec7cfe53a4cec34d494fb38e615b5726a0d0",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/156_byteArrayNe",
+    "expected": "reject",
+    "size": 452816,
+    "sha256": "ab94cae80e84ee72f60d8492391a618e75e892ba4cd1680863e6fd808a8d895b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/157_byteArrayMk",
+    "expected": "accept",
+    "size": 454215,
+    "sha256": "f0334c2a618c7c6adb595be2cd2f693bb41ad3d13dbe73c8a032c509fa4dce6d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/158_byteArrayData",
+    "expected": "accept",
+    "size": 454626,
+    "sha256": "47b746c8eb03009be05174dbf67d57101a8d019c372c50506afc25e2784a9e48",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/159_byteArrayCasesOn",
+    "expected": "accept",
+    "size": 469378,
+    "sha256": "c22aea1985410eb3491650f6daa8e2819fe52c5a637ac370b128a53674db7f02",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/160_byteArrayDecide",
+    "expected": "accept",
+    "size": 691238,
+    "sha256": "aee95fbc58504b1a3a085660e7d416ec5a3d5e75fae0e737eccfcccb73e2ab28",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/161_stringToByteArray",
+    "expected": "accept",
+    "size": 569620,
+    "sha256": "cfba90077add3428970a6c43644538425bd00db4de82c01639a48fe4c934b95d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/162_stringToByteArrayLatin1",
+    "expected": "reject",
+    "size": 569664,
+    "sha256": "6c2f5a1278dc25fb1ff4b0d146990d95d5d8f442509ef531d098421400b79a71",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/163_stringToByteArraySize",
+    "expected": "accept",
+    "size": 576773,
+    "sha256": "9330cc11ae74daaffe9214c86cd7705b0b1c4a16d794d37a067e60079ba0bbe6",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/164_byteArrayHexEscaped",
+    "expected": "accept",
+    "size": 471067,
+    "sha256": "891ca39781f11022586e35e70262927496ec037bae956420f675cb6ecaf0d053",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/165_byteArrayHexUpper",
+    "expected": "reject",
+    "size": 471060,
+    "sha256": "8a41b5df6fb1434a29b7733d92dabc77a56070557abd0e6dd2dee30e1b2fada2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/166_byteArrayHexOdd",
+    "expected": "reject",
+    "size": 470665,
+    "sha256": "9cb965e15a2146f4f795bc294f8fd5d9f48a6294eb6ae938f05e13b025549ca9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/167_byteArrayHexNonHex",
+    "expected": "reject",
+    "size": 470667,
+    "sha256": "47c6f1495e3e1e997f7dbbc723ba201d877765b0b7ba9c9883ebba2183e14dc8",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/168_byteArrayHexPrefix",
+    "expected": "reject",
+    "size": 471063,
+    "sha256": "1771d1aee8454e5c89b3ab89d1e71e6b9661fae83068d8000064b5708eb23488",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "renovation/169_byteArrayNotString",
+    "expected": "reject",
+    "size": 471062,
+    "sha256": "1c8a1915ae40a5b8e7647c6ceb01807cdf012d47073483e9a71f4dd4080eaf5b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/renovation.yaml"
+  },
+  {
+    "name": "tutorial/001_basicDef",
+    "expected": "accept",
+    "size": 371,
+    "sha256": "dd9331713c4f1aa7d2ba35bf155bccb6ccfe0143226a5ad7a420e63a563ed504",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/002_badDef",
+    "expected": "reject",
+    "size": 369,
+    "sha256": "1c357dc18266ac40a449512f6b6a46338f8886c3d13ba50281bff31ecbad0101",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/003_arrowType",
+    "expected": "accept",
+    "size": 626,
+    "sha256": "a839b0ea753ea86eca2479aad4843e0a1e43842781f504429db9c1ed530f2037",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/004_dependentType",
+    "expected": "accept",
+    "size": 464,
+    "sha256": "7aaf32e062c960a4b817f6305fcfbb9ea637bdb2a0c99a614b9a201a3a05068e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/005_constType",
+    "expected": "accept",
+    "size": 901,
+    "sha256": "0bf6e10e315aa0b2b72b73cc291ec2e70d34bdc7b5d57e64024fd335ab60e15b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/006_betaReduction",
+    "expected": "accept",
+    "size": 1367,
+    "sha256": "1e658cd639688f3a6a56d7817ce3d50e4d905070b985439c6004530686352b07",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/007_betaReduction2",
+    "expected": "accept",
+    "size": 1438,
+    "sha256": "6065e498586ff088e2737c665de7e0f240e5886cd7d810f7981ce03bb955c1f2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/008_forallSortWhnf",
+    "expected": "accept",
+    "size": 1205,
+    "sha256": "27c1057d857cd9364c556b84f980cc37beeb453b3b72734f8605f3672d82daef",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/009_forallSortBad",
+    "expected": "reject",
+    "size": 1277,
+    "sha256": "8b890cf56bd22d162d6ca18eb141844888dd319fb12f50e3692c804f143488c9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/010_nonTypeType",
+    "expected": "reject",
+    "size": 1098,
+    "sha256": "aab5363a1b566d56afda670999cff33c7eb0f56a2638b625a34db6f1220cff01",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/011_nonTypeAxiom",
+    "expected": "reject",
+    "size": 1047,
+    "sha256": "d4d6dbfcd4a8c2865247cfd1b7bdf110e42f3051fa12bcc781c1eef1c670e808",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/012_nonPropThm",
+    "expected": "reject",
+    "size": 428,
+    "sha256": "736717649710987222340683284a80be9bb151cbbc933f6dff4d6de769f8fcb1",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/013_thmProof",
+    "expected": "accept",
+    "size": 1349,
+    "sha256": "c711eb3150cd82c10a0a64778eb68cbf8605dd9d816ff65dbe649d344ea274d5",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/014_selfProof",
+    "expected": "reject",
+    "size": 463,
+    "sha256": "1701b1b33035c7695d660385536f7c24d7ecb60909a0e79288a45b242d0e9302",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/015_levelComp1",
+    "expected": "accept",
+    "size": 395,
+    "sha256": "dcaf52209d9dc6c0eb73e069c6cbcbeac83ef884109141a4c37012b0cf9ad18f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/016_levelComp2",
+    "expected": "accept",
+    "size": 413,
+    "sha256": "87c7dc736368f75987c3468d3e91fbc9e788a1c434762fa1ec3eac59a3dfa72f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/017_levelComp3",
+    "expected": "accept",
+    "size": 431,
+    "sha256": "21f12d7d28e5df197b5b7b68688562d8142317fc91552f772cac96cf9aa2ce18",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/018_levelParams",
+    "expected": "accept",
+    "size": 1433,
+    "sha256": "2cfbd5a8e29ab393190fa3950eb6a7419f56c5fe55df439c21e5dfb46732558a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/019_tut06_bad01",
+    "expected": "reject",
+    "size": 431,
+    "sha256": "35d7e3a1612c392e4a8f117e828912c1009de21abc0537cbf2f863dfe690045e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/020_levelComp4",
+    "expected": "accept",
+    "size": 428,
+    "sha256": "3534eae4e221a52385912c2076ae8ef8a4f9c99795b7ff0606e3deea444eb825",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/021_levelComp5",
+    "expected": "accept",
+    "size": 428,
+    "sha256": "6d48965bbec412857148dd0f10eded44670e150bc94026284afd8a2557c86362",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/022_imax1",
+    "expected": "accept",
+    "size": 813,
+    "sha256": "163410ee57b855484cae9237574ac6d7a010830e2e337518a8bc2031dcbc531f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/023_imax2",
+    "expected": "accept",
+    "size": 832,
+    "sha256": "234922dbd62068ef121d50bbe6daac0c39964be5f9cce81ce046a6e3321f2924",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/024_levelMaxComm",
+    "expected": "accept",
+    "size": 528,
+    "sha256": "aa4f70bffb38ad647b389aba48f74e675abaaed5c68745af2c8172aef7c995bd",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/025_levelMaxAssoc",
+    "expected": "accept",
+    "size": 627,
+    "sha256": "a2583df61df1d423f5a49e47c2cbaf01b630f5fb6ede77a32717ceaca1faef13",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/026_levelMaxIdem",
+    "expected": "accept",
+    "size": 451,
+    "sha256": "4a5dc033b6f3c5a5cb2033fcecfa93b826e8c0ef5aab60795bacbc6fe8bc2a40",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/027_levelMaxAbsorb",
+    "expected": "accept",
+    "size": 530,
+    "sha256": "0987fea055f4324748bfbb04269f895979b03c5eb8ea190913ec0667614518cc",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/028_inferVar",
+    "expected": "accept",
+    "size": 717,
+    "sha256": "34e5779bbfa8acd508d8b61628f2e4bdbd0b9eadaa852136ce6eadc43e4e7983",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/029_defEqLambda",
+    "expected": "accept",
+    "size": 1395,
+    "sha256": "d06682c0907ef34796eed1fac3d2286f2264481f47b99faf3441380aff90700b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/030_peano1",
+    "expected": "accept",
+    "size": 3696,
+    "sha256": "83dc4fe542adaa1d58f483c280bf086c5f75d97785dd764f6e6cb4c407b4bb5a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/031_peano2",
+    "expected": "accept",
+    "size": 4570,
+    "sha256": "f8dd42a6f5f4be71884c1fa09da54c45dccd5103bfc8c8ca0825ce62b8898831",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/032_peano3",
+    "expected": "accept",
+    "size": 5010,
+    "sha256": "7e4fcddec74816b360dcb5b5a5c6939f33afdc52ee06a49bc17fb1dbe1114094",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/033_letType",
+    "expected": "accept",
+    "size": 493,
+    "sha256": "0867b3c303caf451f34272c93612dac791f4450c74151df98990a5a7a6c766ee",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/034_letTypeDep",
+    "expected": "accept",
+    "size": 669,
+    "sha256": "ecb296aadc9f36aeffb0a3165c32aacba2f2536cb6bb8b028dc799456bd8134f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/035_letRed",
+    "expected": "accept",
+    "size": 598,
+    "sha256": "44bef9bb424fb9bb44a4155ade8305731966b4da8ca2ccc0aedb3e156dad0c13",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/036_empty",
+    "expected": "accept",
+    "size": 1306,
+    "sha256": "d647d88adb144e1310484401d78866668f122f50515bcb1196ce4e8236851a97",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/037_boolType",
+    "expected": "accept",
+    "size": 2455,
+    "sha256": "260be7ccc385d4f3b1c68d634e2fbe30b57c67ec5a7ac8f2754a93238fe9354a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/038_twoBool",
+    "expected": "accept",
+    "size": 4416,
+    "sha256": "bd575e58f5d0519e73838b7da0491635466df5223b54c4ae2bc2620159408874",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/039_andType",
+    "expected": "accept",
+    "size": 3349,
+    "sha256": "ba7b1e77a707f9808b4c8aca434e46a01c70c7c88e2ef98899c43639cd0fce3b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/040_prodType",
+    "expected": "accept",
+    "size": 3995,
+    "sha256": "a0072e7cf421fea4e47a4d46e1bf469b103a1916be15028ca05dc2e516d7a900",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/041_pprodType",
+    "expected": "accept",
+    "size": 3961,
+    "sha256": "7abe031065a0c9b8358b78a02bccdf2187ab31296f841638c13f95cf582caa96",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/042_pUnitType",
+    "expected": "accept",
+    "size": 1919,
+    "sha256": "8eb19360e44bf27b56279a8636a21b1057d811bb0973555192c27370b6425a21",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/043_eqType",
+    "expected": "accept",
+    "size": 3401,
+    "sha256": "80cb749fb04d64ec8a61c6322724d5055583317db860b03dedc3b6a007df2606",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/044_natDef",
+    "expected": "accept",
+    "size": 3470,
+    "sha256": "9b8ca0481e102c03378c958103559407962b2bda4703a2873e429ed240e48f96",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/045_rbTreeDef",
+    "expected": "accept",
+    "size": 16316,
+    "sha256": "be0b5469041405033599d101a0f903f3343b00b2628f8481295dc233a94107e5",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/046_inductBadNonSort",
+    "expected": "reject",
+    "size": 1261,
+    "sha256": "08335c587183e3ffe0a69e528b337d74add7f2cafaae45f89193392dd76cc4ce",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/047_inductBadNonSort2",
+    "expected": "reject",
+    "size": 644,
+    "sha256": "9e16b5a3d6f2ad6e759b7482b3cde1c12415299509d06020e29b3b281aeb27ca",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/048_inductLevelParam",
+    "expected": "reject",
+    "size": 593,
+    "sha256": "8da5d08fc89a435c842cf978cf2e86a28545addb771ad1775264c139884285a7",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/049_inductTooFewParams",
+    "expected": "reject",
+    "size": 626,
+    "sha256": "6e70fb23980d1e50786ccc1417ecd721c6c9db2312b4e63bf4024dc791452592",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/050_inductWrongCtorParams",
+    "expected": "reject",
+    "size": 1243,
+    "sha256": "53a7465fb0ad9bba8b9381b6c06a66d48155eee89a1eedf3c51bebc8b7e253d6",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/051_inductWrongCtorResParams",
+    "expected": "reject",
+    "size": 1369,
+    "sha256": "60c9a8cba4276a6d23eb1c387c55a72dc8f8d1d8a8dcb7cb38d47f25854ac38f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/052_inductWrongCtorResLevel",
+    "expected": "reject",
+    "size": 1487,
+    "sha256": "44bf6fc6a2cf51638699953d4ba7b606d6a9408f8046a144362bbcf538b741e6",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/053_inductInIndex",
+    "expected": "reject",
+    "size": 1161,
+    "sha256": "b456448ae7e23e762fcab545e72f9ca888757edc84e5bea8c63c9b8c4598cb13",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/054_indNeg",
+    "expected": "reject",
+    "size": 1073,
+    "sha256": "19b61f92df66aff585b1824849b61653c247b8c9946731439f5e6451d0c5eaae",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/055_reduceCtorParam.mk",
+    "expected": "accept",
+    "size": 4256,
+    "sha256": "96fa60ac16ef16fbda1fa694115df730e408057b241f938734d2cb858132da1c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/056_reduceCtorType.mk",
+    "expected": "reject",
+    "size": 1625,
+    "sha256": "3a378bc6dd9964976c9fd2f1561bef1150d4a964f8f6ea9982579b0a7a7377a3",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/057_indNegReducible",
+    "expected": "reject",
+    "size": 1846,
+    "sha256": "082cb4acde8a3e67cc1d2cc8133c03969ce9bd1fb1d9c76ad4f60653c5622373",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/058_predWithTypeField",
+    "expected": "accept",
+    "size": 1829,
+    "sha256": "a6812a1637a144a79c3993c3bfaf28135a12b5e22bb2e338d0d3a55bdc4f7a2d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/059_typeWithTypeField",
+    "expected": "accept",
+    "size": 2192,
+    "sha256": "2530204e6db3f8b31136780af5139ad4694fcf1f07b2a129086ed65c27c429f2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/060_typeWithTypeFieldPoly",
+    "expected": "accept",
+    "size": 2266,
+    "sha256": "323c522094c82b9290dd966b371fc7ed10cc87608f4c0d653227e70cc90f2643",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/061_typeWithTooHighTypeField.mk",
+    "expected": "reject",
+    "size": 1019,
+    "sha256": "1cb250425556e4cb8055b7cbecd8a36e543013e47a1e1bf7abb65cd4d840c5b9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/062_emptyRec",
+    "expected": "accept",
+    "size": 1347,
+    "sha256": "6222ff9e6b86a436bed69d62e93136571a61d1c4c7fa04268a6e61500c410026",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/063_boolRec",
+    "expected": "accept",
+    "size": 3170,
+    "sha256": "ee085780b4f09345688a0b8bd10965ce86d16691eb4dcdb3ca57cf27df13872f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/064_twoBoolRec",
+    "expected": "accept",
+    "size": 5016,
+    "sha256": "309cb19b83a3ff564c534202c6cdcdbad73da357c6ec359a3b17025b7a7c938f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/065_andRec",
+    "expected": "accept",
+    "size": 3389,
+    "sha256": "d6cb8dab0278e650c4b875a5f0f1803fa3eaefa30e995d1e5d2b22c7c255694c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/066_prodRec",
+    "expected": "accept",
+    "size": 4187,
+    "sha256": "851b2603303a0d93ccb99fea85bb031a1b20aa99bebfdffe3ebeff2e75c25fb3",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/067_pprodRec",
+    "expected": "accept",
+    "size": 4133,
+    "sha256": "50274383078e75e6bae57606bdf867bc38a4e4c848f0b9c1b4a685cac5ebb0b8",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/068_punitRec",
+    "expected": "accept",
+    "size": 2303,
+    "sha256": "3378f087ffb701fcfc83b7a41cdcd8b3c6ef38b437834d7e610d85f9f9f144dd",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/069_eqRec",
+    "expected": "accept",
+    "size": 3446,
+    "sha256": "70e6ff8500a084f2e6516f367d446f5d44b571dd3963a2135b4d84086ff2b6e6",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/070_nRec",
+    "expected": "accept",
+    "size": 3472,
+    "sha256": "91491ba00a213300845d17781777283b61d7bc1b9c87d1785e146bf767ab75ef",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/071_rbTreeRef",
+    "expected": "accept",
+    "size": 16782,
+    "sha256": "3601da3b85a8eb0adcea6969c02fc6f105106cf411beafb673b9f98e601010fb",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/072_boolPropRec",
+    "expected": "accept",
+    "size": 1917,
+    "sha256": "8ff92614cfb7281b3571c0a507c67d36b6b217737aa8cebfe99c9773ed27b53a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/073_BogusRecursor",
+    "expected": "reject",
+    "size": 2015,
+    "sha256": "d7588a1334d8982a6730084560c2466ebc3ee16b2d9ed419cb56e54cd5ad020b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/074_existsRec",
+    "expected": "accept",
+    "size": 3188,
+    "sha256": "4ab9ca0e138f6b1ff72a2a4e9c5fdff7c16aae4e907f5b9efa511cf097d9e576",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/075_typeSingletonRecReduction",
+    "expected": "accept",
+    "size": 8318,
+    "sha256": "60bd013416af22e16bf0e04ebb693b2414ca42b40ed0763dde637bb2adfecadf",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/076_sortElimPropRec",
+    "expected": "accept",
+    "size": 5472,
+    "sha256": "250da41b5dc442a02e832533d9dc342d6db44f690fe95966905f5e47bb8cfe9c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/077_sortElimProp2Rec",
+    "expected": "accept",
+    "size": 6495,
+    "sha256": "b14cc10492d5582baa8be88b1d298346fd054af7227b2682c17516b2d9155c12",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/078_boolRecEqns",
+    "expected": "accept",
+    "size": 10930,
+    "sha256": "5a2fe10b744062effbf0f55a65cec906a4e5b335a59e2848134908ed755dad14",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/079_prodRecEqns",
+    "expected": "accept",
+    "size": 9992,
+    "sha256": "b27747b478ca58eb27f5d249966e7da26be5a031b44abe8e1d0b39270a5a8d91",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/080_nRecReduction",
+    "expected": "accept",
+    "size": 13274,
+    "sha256": "10f67d4cb5bef07f3536a77e34d677c8d98e7cdfedc47e68a1c2623a2c56f263",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/081_listRecReduction",
+    "expected": "accept",
+    "size": 18121,
+    "sha256": "643885669d6c2e9eb2c7b290bb1a34ba6a890ef50f20e0ac9f5d120ddc544d83",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/082_RBTree.id_spec",
+    "expected": "accept",
+    "size": 49316,
+    "sha256": "aee12c3225c3d82aae5a44fed7d183cb70db5a2146b0501da7f1b82efff939d5",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/083_And.right",
+    "expected": "accept",
+    "size": 4429,
+    "sha256": "7b61bd4705214fa88fae00282afc62c7f47381976d1c228570fabe85a5dc62d6",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/084_Prod.snd",
+    "expected": "accept",
+    "size": 4722,
+    "sha256": "cb6c2956b5af13076cb52120bf0c51306a034264395f6b220d4f9970d0df225f",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/085_PProd.snd",
+    "expected": "accept",
+    "size": 4687,
+    "sha256": "aa38e522425fd66f0d1a6d766f1479d2bccbbbdc887932f31d8b4f353819eda8",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/086_PSigma.snd",
+    "expected": "accept",
+    "size": 5214,
+    "sha256": "1b57691873e117b5f7ac12aecb342daaf264d44a11ae93970fc25b63635528a0",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/087_projOutOfRange",
+    "expected": "reject",
+    "size": 3951,
+    "sha256": "9a4aa5f857eca428fac3a36b16c187342851b3c32341b8e61d7e37565430aa96",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/088_projNotStruct",
+    "expected": "reject",
+    "size": 3635,
+    "sha256": "b772bb4644222422b42875f7faa9c61396afce761fe1b0238cec429e407d0f0c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/089_projProp1",
+    "expected": "reject",
+    "size": 7803,
+    "sha256": "2686bbecbf9975f9d4b110fbe64eaa288412b7a735c06502d16f08457bede781",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/090_projProp2",
+    "expected": "reject",
+    "size": 7803,
+    "sha256": "6b9e1b4ea42a737563ca921b5607f29fc486765e5fa63f83140b819fd1e404bc",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/091_projProp3",
+    "expected": "reject",
+    "size": 7803,
+    "sha256": "211b40ad5549aa62146196881e9bb66b16cf00048371b423d101458a0a37cf32",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/092_projProp4",
+    "expected": "reject",
+    "size": 7803,
+    "sha256": "5f86a33e2c229130f278363717d48b156714bd3e6204832852639b7845a73048",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/093_projProp5",
+    "expected": "reject",
+    "size": 7998,
+    "sha256": "9c0bb10d26975bfd1653fb40dd2417fa1ce5f51343984f9f2cf1b0de725fb4c5",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/094_projProp6",
+    "expected": "reject",
+    "size": 7803,
+    "sha256": "78bc75b0f789e131fe2010b1de6493d896cdce8b8982f3870c95325e1f74746b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/095_projDataIndexRec",
+    "expected": "accept",
+    "size": 7142,
+    "sha256": "c166cd36ceb0f6a2e59b0309a78e3cc6a760150b45c6c395a5d3bf7f1e412cdc",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/096_projIndexData",
+    "expected": "reject",
+    "size": 13992,
+    "sha256": "c516204226089cb05b3d0301cc2a01600391927936a7ba100e5a3773689f9260",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/097_projIndexData2",
+    "expected": "reject",
+    "size": 13994,
+    "sha256": "13fafa62bcfce498dc2f0c2b10b0d395b1e62e1696eb99a244aef0bcaeb309ee",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/098_projRed",
+    "expected": "accept",
+    "size": 10374,
+    "sha256": "d61f60879c588f8837af540fcda57b12819f978876788c8c024c225140bf8557",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/099_ruleK",
+    "expected": "accept",
+    "size": 6775,
+    "sha256": "2a6fff18113baf3d2a0017da49f535f0e4a04c8b36f7ebbad3f1513b85188ba5",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/100_ruleKbad",
+    "expected": "reject",
+    "size": 6779,
+    "sha256": "d8f55d9ac1e2fa32e6d8f5e02f62218e11728f8630d822bf595cce0183b06f8b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/101_aNatLit",
+    "expected": "accept",
+    "size": 3179,
+    "sha256": "449df5f100720ce2b52829a1b0523ac5da92f525e2996f2680361b91990c64e9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/102_natLitEq",
+    "expected": "accept",
+    "size": 6425,
+    "sha256": "5e5d0594eac953c52bdcb5997b35e0c5c224c335a3a75479eba25a784cc8ca52",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/103_proofIrrelevance",
+    "expected": "accept",
+    "size": 5231,
+    "sha256": "e4aba81b0e9147104a8c3b1e699e22867ee86c53ae2c62276fd5c5fa2725e41d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/104_proofIrrelevanceBad",
+    "expected": "reject",
+    "size": 4928,
+    "sha256": "9c27d4d438fbc384a9f6980734d3519bc4bd4b17b86e292f579c3aef915c6957",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/105_proofIrrelevanceWhnf",
+    "expected": "accept",
+    "size": 5834,
+    "sha256": "a0328a45fc31ac4b5908cc329765f45819d69ac81e3265b57abe912fe5220144",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/106_proofIrrelevanceUnderBinder",
+    "expected": "accept",
+    "size": 2589,
+    "sha256": "c3c12fb485503c20891e06855c7e131dad2017e179f0b68396f1ac14048496df",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/107_unitEta1",
+    "expected": "accept",
+    "size": 6544,
+    "sha256": "051bf425e2e72e7c355fc8c77c90a39f9197294ddf9b5171afda406e331090f4",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/108_unitEta2",
+    "expected": "accept",
+    "size": 6241,
+    "sha256": "58c595b2b791438c1b80a7cb530f758ba69f2bc7ec089f5500e54911dc43aef4",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/109_unitEta3",
+    "expected": "accept",
+    "size": 6322,
+    "sha256": "23a6e2834be2129bb01ee42d18594dd59f97320141f386af904ae66a1764dc1c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/110_indexedUnitEta",
+    "expected": "reject",
+    "size": 7597,
+    "sha256": "36f3b3f34cf2ef85ee061ccff6113378320a3b3a5bda3882d54c21ccfc8d5e28",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/111_structEta",
+    "expected": "accept",
+    "size": 13057,
+    "sha256": "d3f5b7118a2a0e179b52106ee2a21967272a4a77b18c3572759dae8034b7cb61",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/112_indexedStructEta",
+    "expected": "reject",
+    "size": 9009,
+    "sha256": "0f33260f548d56082eed691e3880c5820ea69c1361d045e1f90010c2111c0cfa",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/113_funEta",
+    "expected": "accept",
+    "size": 5412,
+    "sha256": "047464ea46696cf39433f68effb558bb907c81b6901720c62c50f3fa2dd40d54",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/114_funEtaDep",
+    "expected": "accept",
+    "size": 5520,
+    "sha256": "4a711e98bfab1a3c7afbf74359dc68ae36c2a9afc406a789e75927f514b92ec2",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/115_funEtaBad",
+    "expected": "reject",
+    "size": 5056,
+    "sha256": "bb3c478c86cb0940c817bfea13315953ce86c100334b5f1509945f1781bc9f10",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/116_reflOccLeft",
+    "expected": "reject",
+    "size": 3977,
+    "sha256": "1b96653a5b2323344c1168d68488ea19e7d5689ed730b065af9173ab885486ce",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/117_reflOccInIndex",
+    "expected": "reject",
+    "size": 4165,
+    "sha256": "56a3b4890f33e6d4950fa12d0c1be527b71cb714e078154c4dd64587add3e3cc",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/118_reduceCtorParamRefl.mk",
+    "expected": "accept",
+    "size": 4720,
+    "sha256": "d0c7a7926a0b8e38d4bc71dc06f9f56217a8ac216716ef0f9441fc4cf3906fa4",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/119_reduceCtorParamRefl2.mk",
+    "expected": "accept",
+    "size": 4720,
+    "sha256": "c4e341acd60ff26c29785b2c4b24b315e3f0af6c500dac5cc189c03af327b26c",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/120_rTreeRec",
+    "expected": "accept",
+    "size": 5792,
+    "sha256": "9785f622ad2137a43acc7a8f6f942f9122ea64593b9167cdab5ed71b4a6e24e0",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/121_rtreeRecReduction",
+    "expected": "accept",
+    "size": 11212,
+    "sha256": "a98e376a79a7282c17994d33cd620474f60d78c428eeb968dd973a47b4f8096a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/122_accRecType",
+    "expected": "accept",
+    "size": 6319,
+    "sha256": "7f1da1e2f166c328764f61ad77a4525818393ccd4e15ef1b1fc821f0149d44ed",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/123_quotMkType",
+    "expected": "accept",
+    "size": 6585,
+    "sha256": "047ea15c6f44c437e3dc84b0bfd05cfa1cf02f688edd8d7ba8dce8d8ef2c075b",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/124_quotIndType",
+    "expected": "accept",
+    "size": 6625,
+    "sha256": "63f3c0130b4c85def11693c43a6a4e667011728b882614732cd26676a8dedac3",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/125_quotLiftType",
+    "expected": "accept",
+    "size": 6631,
+    "sha256": "8af9eb3de95c7d202596d9224e7ef5d2895737e191ce68f4abb7063d00f87815",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/126_quotSoundType",
+    "expected": "accept",
+    "size": 7469,
+    "sha256": "455e59f54efac355f594c4e51b618228c1b85c0cd200f0d38e19d600a98d4f35",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/127_quotLiftReduction",
+    "expected": "accept",
+    "size": 8094,
+    "sha256": "eb5d9f8ffca70e39f2d7157454af0acb90727d536e163a7a61e765ea3a5c3dbc",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/128_quotIndReduction",
+    "expected": "accept",
+    "size": 7954,
+    "sha256": "b26bc1205e7460e7b3548426fe68c1f1413ffca56e542f8883606e62b4fb0b3e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/129_dup_defs",
+    "expected": "reject",
+    "size": 479,
+    "sha256": "5e0de8add2a72d0d9d9607584ce8b04ffc4480dc8287e46a82ea5ee25d6182c6",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/130_dup_ind_def",
+    "expected": "reject",
+    "size": 1782,
+    "sha256": "ea63e0f2cca7ae33c6d11071bea32692ecccf42d557949549815da5d987cc9e9",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/131_dup_ctor_def",
+    "expected": "reject",
+    "size": 1783,
+    "sha256": "cc62313b1fc0ccd04b3616e66adaf1275b14ad2b75799810180a5e690281d812",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/132_dup_rec_def",
+    "expected": "reject",
+    "size": 1782,
+    "sha256": "593d98f5ad63993de8ff108a57e6cc72c095ceb0fa70d283fc4fd5f151f72e97",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/133_misnamed_rec_user",
+    "expected": "reject",
+    "size": 2082,
+    "sha256": "38cc7eeb6bd7d4da847a6f57b2042126a8e1b84a387ed25e62095998b750e17d",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/134_dup_rec_def2",
+    "expected": "reject",
+    "size": 1824,
+    "sha256": "f1c716beca7ebacb5232b347d18273d67d9730eb7acc02a074dad97665e86d1a",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/135_dup_ctor_rec",
+    "expected": "reject",
+    "size": 1624,
+    "sha256": "aad175b58b17b2246b8e59a811cfe3e3901b987c38809d750667232f1816df5e",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/136_DupConCon",
+    "expected": "reject",
+    "size": 2284,
+    "sha256": "0c2d23a8ac77606d79d8d499a5c02e0123d5063dbce25ae055eb829254feb857",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/137_falseFromUnsafe",
+    "expected": "reject",
+    "size": 1445,
+    "sha256": "cd5596a42e44678d36bf9a84bd827e625386d0c977a06b3ae6d407cb606375ed",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  },
+  {
+    "name": "tutorial/138_falseFromPartial",
+    "expected": "reject",
+    "size": 1448,
+    "sha256": "b2e481a9aa7ff3cd2f881fc0a547784d938a0b3f70f11880547cd329f1d8f0ae",
+    "status": "LOCKED_ARCHIVE",
+    "yaml_file": "tests/tutorial.yaml"
+  }
+]

@@ -1,0 +1,951 @@
+[
+  {
+    "file": "locks/Arrow7000--reachability@d822b1c70b4a6ec858b54ee51f12b0cb30628982/lake-manifest.json",
+    "kind": "lake",
+    "packages": [
+      {
+        "inputRev": "v4.34.1",
+        "name": "mathlib",
+        "path": null,
+        "rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/mathlib4"
+      },
+      {
+        "inputRev": "main",
+        "name": "plausible",
+        "path": null,
+        "rev": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/plausible"
+      },
+      {
+        "inputRev": "main",
+        "name": "LeanSearchClient",
+        "path": null,
+        "rev": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/LeanSearchClient"
+      },
+      {
+        "inputRev": "main",
+        "name": "importGraph",
+        "path": null,
+        "rev": "e928b72544873815af278d38681b31c0293588e3",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/import-graph"
+      },
+      {
+        "inputRev": "main",
+        "name": "proofwidgets",
+        "path": null,
+        "rev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/ProofWidgets4"
+      },
+      {
+        "inputRev": "master",
+        "name": "aesop",
+        "path": null,
+        "rev": "355695d523e41d0554926416cba2a2b3544fbbc9",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/aesop"
+      },
+      {
+        "inputRev": "master",
+        "name": "Qq",
+        "path": null,
+        "rev": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/quote4"
+      },
+      {
+        "inputRev": "main",
+        "name": "batteries",
+        "path": null,
+        "rev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/batteries"
+      },
+      {
+        "inputRev": "v4.34.0",
+        "name": "Cli",
+        "path": null,
+        "rev": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover/lean4-cli"
+      }
+    ]
+  },
+  {
+    "file": "locks/Arrow7000--reachability@d822b1c70b4a6ec858b54ee51f12b0cb30628982/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.34.1"
+  },
+  {
+    "file": "locks/cedar-policy--cedar-spec@326d93c24490c90607a3e257318e9c6a049c8116/cedar-lean/lake-manifest.json",
+    "kind": "lake",
+    "packages": [
+      {
+        "inputRev": "v4.36.0",
+        "name": "batteries",
+        "path": null,
+        "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/batteries"
+      }
+    ]
+  },
+  {
+    "file": "locks/cedar-policy--cedar-spec@326d93c24490c90607a3e257318e9c6a049c8116/cedar-lean/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.36.0"
+  },
+  {
+    "file": "locks/cedar-policy--cedar-spec@326d93c24490c90607a3e257318e9c6a049c8116/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "cedar-lean/lean-toolchain"
+  },
+  {
+    "file": "locks/gonercat--soulgem@31be91f38ef539481fae63c11d6402224c9e0091/lake-manifest.json",
+    "kind": "lake",
+    "packages": []
+  },
+  {
+    "file": "locks/gonercat--soulgem@31be91f38ef539481fae63c11d6402224c9e0091/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.38.0-rc2"
+  },
+  {
+    "file": "locks/intgrah--sokonanoda@273cf2a279ca21e1800efc2bfa458030eae07bf5/Cargo.lock",
+    "kind": "cargo",
+    "packages": [
+      {
+        "checksum": "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923",
+        "name": "allocator-api2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.2.21"
+      },
+      {
+        "checksum": "824a212faf96e9acacdbd09febd34438f8f711fb84e09a8916013cd7815ca28d",
+        "name": "anstream",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.0"
+      },
+      {
+        "checksum": "940b3a0ca603d1eade50a4846a2afffd5ef57a9feac2c0e2ec2e14f9ead76000",
+        "name": "anstyle",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.14"
+      },
+      {
+        "checksum": "52ce7f38b242319f7cabaa6813055467063ecdc9d355bbb4ce0c68908cd8130e",
+        "name": "anstyle-parse",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.0"
+      },
+      {
+        "checksum": "40c48f72fd53cd289104fc64099abca73db4166ad86ea0b4341abe65af83dadc",
+        "name": "anstyle-query",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.1.5"
+      },
+      {
+        "checksum": "291e6a250ff86cd4a820112fb8898808a366d8f9f58ce16d1f538353ad55747d",
+        "name": "anstyle-wincon",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "3.0.11"
+      },
+      {
+        "checksum": "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53",
+        "name": "autocfg",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.5.1"
+      },
+      {
+        "checksum": "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649",
+        "name": "bumpalo",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "3.20.3"
+      },
+      {
+        "checksum": "f360145194ee8e21db5ee7f3fcd4fe52210864c75c985dae33218202c8bbe040",
+        "name": "cc",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.5.1"
+      },
+      {
+        "checksum": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
+        "name": "cfg-if",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.5"
+      },
+      {
+        "checksum": "65c35e4b699c7e15ccbe7ee35c005e4fc0a278d22238a2857e6ce2dadeda1b06",
+        "name": "chacha20",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.10.2"
+      },
+      {
+        "checksum": "aa8876b300ab35ba921adea3dfd70157a46249b33f95c9084ae5709785478946",
+        "name": "clap",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "4.6.7"
+      },
+      {
+        "checksum": "ec0797fb7aeb1406c84efac526901f7ec3ead2124f946b494e72879d4b54704d",
+        "name": "clap_builder",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "4.6.7"
+      },
+      {
+        "checksum": "f9c751b79415d4e559e3d1fcf128e09e720eb673a06d26cf6f392d37d75b66e0",
+        "name": "clap_derive",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "4.6.7"
+      },
+      {
+        "checksum": "1c133bc6a41be0d194c306b5506d15e6feeea7b1d6604bd3f8310dfb2ca96486",
+        "name": "clap_lex",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.1.1"
+      },
+      {
+        "checksum": "1d07550c9036bf2ae0c684c4297d503f838287c83c53686d05370d0e139ae570",
+        "name": "colorchoice",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.5"
+      },
+      {
+        "checksum": "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566",
+        "name": "cpufeatures",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.3.1"
+      },
+      {
+        "checksum": "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f",
+        "name": "equivalent",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.2"
+      },
+      {
+        "checksum": "aedcfb3409746eddb02b9e19ebda1c3394f759a152e48ee875a0844d1b955484",
+        "name": "find-msvc-tools",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.1.14"
+      },
+      {
+        "checksum": "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb",
+        "name": "foldhash",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.2.0"
+      },
+      {
+        "checksum": "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099",
+        "name": "getrandom",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.4.3"
+      },
+      {
+        "checksum": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a",
+        "name": "hashbrown",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.17.1"
+      },
+      {
+        "checksum": "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea",
+        "name": "heck",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.5.0"
+      },
+      {
+        "checksum": "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855",
+        "name": "indexmap",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "2.14.2"
+      },
+      {
+        "checksum": "a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695",
+        "name": "is_terminal_polyfill",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.70.2"
+      },
+      {
+        "checksum": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
+        "name": "itoa",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.18"
+      },
+      {
+        "checksum": "3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2",
+        "name": "libc",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.2.189"
+      },
+      {
+        "checksum": "6a45a52f43e1c16f667ccfe4dd8c85b7f7c204fd5e3bf46c5b0db9a5c3c0b8e9",
+        "name": "libmimalloc-sys",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.1.49"
+      },
+      {
+        "checksum": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+        "name": "memchr",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "2.8.3"
+      },
+      {
+        "checksum": "d1219ed1b7f229ee7104d281dd01d6802fe28bb6e95d292942c4daacdeb798c0",
+        "name": "memmap2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.9.11"
+      },
+      {
+        "checksum": "2d4139bb28d14ad1facf21d5eb8825051b326e172d216b39f6d31df53cc97862",
+        "name": "mimalloc",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.1.52"
+      },
+      {
+        "checksum": "93e7820bc0a80a0238e650327316f929ba18d5be054b647490a3a6a339f3e7c0",
+        "name": "num-bigint",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.5.1"
+      },
+      {
+        "checksum": "7ce2d95d4b3734dc35aa2f45e1aa22cd416814592a4f9d9205e11affd5b8e10b",
+        "name": "num-integer",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.1.47"
+      },
+      {
+        "checksum": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841",
+        "name": "num-traits",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.2.19"
+      },
+      {
+        "checksum": "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe",
+        "name": "once_cell_polyfill",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.70.2"
+      },
+      {
+        "checksum": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+        "name": "proc-macro2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.107"
+      },
+      {
+        "checksum": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+        "name": "quote",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.47"
+      },
+      {
+        "checksum": "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf",
+        "name": "r-efi",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "6.0.0"
+      },
+      {
+        "checksum": "65c9fb96cbc91e3478eaae79a69fcd3f1ae4ad052e471fe6732fff548984b4af",
+        "name": "rand",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.10.3"
+      },
+      {
+        "checksum": "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69",
+        "name": "rand_core",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.10.1"
+      },
+      {
+        "checksum": "6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d",
+        "name": "rustc-hash",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "2.1.3"
+      },
+      {
+        "checksum": "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd",
+        "name": "semver",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.28"
+      },
+      {
+        "checksum": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+        "name": "serde",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.229"
+      },
+      {
+        "checksum": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+        "name": "serde_core",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.229"
+      },
+      {
+        "checksum": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+        "name": "serde_derive",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.229"
+      },
+      {
+        "checksum": "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14",
+        "name": "serde_json",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.151"
+      },
+      {
+        "checksum": "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba",
+        "name": "shlex",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "2.0.1"
+      },
+      {
+        "checksum": "f9395f0f0eee849a9b707b2f06bb92a6a422090e2123bb2ef8e87a0e61892a8e",
+        "name": "smallvec",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.16.2"
+      },
+      {
+        "checksum": null,
+        "name": "sokonanoda",
+        "source": null,
+        "version": "0.5.0"
+      },
+      {
+        "checksum": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+        "name": "strsim",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.11.1"
+      },
+      {
+        "checksum": "8593e8e72159ed2257d083c7a454a85cbf854f37a0966d8d483aff8c8a3ebcee",
+        "name": "syn",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "3.0.6"
+      },
+      {
+        "checksum": "d245f478577f809a851594d02313b640fb437e0bb33866753cff937863096954",
+        "name": "unicode-ident",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.26"
+      },
+      {
+        "checksum": "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821",
+        "name": "utf8parse",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.2.2"
+      },
+      {
+        "checksum": "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5",
+        "name": "windows-link",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.2.1"
+      },
+      {
+        "checksum": "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc",
+        "name": "windows-sys",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.61.2"
+      },
+      {
+        "checksum": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b",
+        "name": "zmij",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.23"
+      }
+    ]
+  },
+  {
+    "file": "locks/leanprover-community--mathlib4@59eeb892afd065d2c2235b764388c2ea2f47e00b/lake-manifest.json",
+    "kind": "lake",
+    "packages": [
+      {
+        "inputRev": "main",
+        "name": "plausible",
+        "path": null,
+        "rev": "b6d76426a778d5a133956ce483e1f182583dd974",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/plausible"
+      },
+      {
+        "inputRev": "main",
+        "name": "LeanSearchClient",
+        "path": null,
+        "rev": "fe9ef9afdd6d2b6ac9d7923d4a9c7f3c217fb830",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/LeanSearchClient"
+      },
+      {
+        "inputRev": "main",
+        "name": "importGraph",
+        "path": null,
+        "rev": "5367cb7fd6fc27cccab7924403700b02f1b04304",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/import-graph"
+      },
+      {
+        "inputRev": "main",
+        "name": "proofwidgets",
+        "path": null,
+        "rev": "a4e31287812b336da4157acba693ada59c2db9f8",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/ProofWidgets4"
+      },
+      {
+        "inputRev": "master",
+        "name": "aesop",
+        "path": null,
+        "rev": "81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/aesop"
+      },
+      {
+        "inputRev": "master",
+        "name": "Qq",
+        "path": null,
+        "rev": "4169ba6aae5abe976d4bebcbc72b1c5172e10cec",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/quote4"
+      },
+      {
+        "inputRev": "main",
+        "name": "batteries",
+        "path": null,
+        "rev": "8002ef06ee5effdaac88429206cffe6a99bd5bfc",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/batteries"
+      },
+      {
+        "inputRev": "v4.38.0-rc1",
+        "name": "Cli",
+        "path": null,
+        "rev": "9fa0fa47ad078749f0fb4d8de1ba707bf5bdda01",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover/lean4-cli"
+      }
+    ]
+  },
+  {
+    "file": "locks/leanprover-community--mathlib4@59eeb892afd065d2c2235b764388c2ea2f47e00b/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.38.0-rc1"
+  },
+  {
+    "file": "locks/leanprover--con-leche@2605918cd2ebcb897eb357b29d3a3b7f8298a31e/lake-manifest.json",
+    "kind": "lake",
+    "packages": []
+  },
+  {
+    "file": "locks/leanprover--con-leche@2605918cd2ebcb897eb357b29d3a3b7f8298a31e/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.37.0"
+  },
+  {
+    "file": "locks/leanprover--con-leche@2899d8c104009e09bc8eca475e1e6467fdf9aa24/lake-manifest.json",
+    "kind": "lake",
+    "packages": []
+  },
+  {
+    "file": "locks/leanprover--con-leche@2899d8c104009e09bc8eca475e1e6467fdf9aa24/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.37.0"
+  },
+  {
+    "file": "locks/leanprover--cslib@8279282593a9c0903f6632ff173309b06808747f/lake-manifest.json",
+    "kind": "lake",
+    "packages": [
+      {
+        "inputRev": "v4.38.0-rc1",
+        "name": "mathlib",
+        "path": null,
+        "rev": "59eeb892afd065d2c2235b764388c2ea2f47e00b",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/mathlib4"
+      },
+      {
+        "inputRev": "main",
+        "name": "plausible",
+        "path": null,
+        "rev": "b6d76426a778d5a133956ce483e1f182583dd974",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/plausible"
+      },
+      {
+        "inputRev": "main",
+        "name": "LeanSearchClient",
+        "path": null,
+        "rev": "fe9ef9afdd6d2b6ac9d7923d4a9c7f3c217fb830",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/LeanSearchClient"
+      },
+      {
+        "inputRev": "main",
+        "name": "importGraph",
+        "path": null,
+        "rev": "5367cb7fd6fc27cccab7924403700b02f1b04304",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/import-graph"
+      },
+      {
+        "inputRev": "main",
+        "name": "proofwidgets",
+        "path": null,
+        "rev": "a4e31287812b336da4157acba693ada59c2db9f8",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/ProofWidgets4"
+      },
+      {
+        "inputRev": "master",
+        "name": "aesop",
+        "path": null,
+        "rev": "81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/aesop"
+      },
+      {
+        "inputRev": "master",
+        "name": "Qq",
+        "path": null,
+        "rev": "4169ba6aae5abe976d4bebcbc72b1c5172e10cec",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/quote4"
+      },
+      {
+        "inputRev": "main",
+        "name": "batteries",
+        "path": null,
+        "rev": "8002ef06ee5effdaac88429206cffe6a99bd5bfc",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/batteries"
+      },
+      {
+        "inputRev": "v4.38.0-rc1",
+        "name": "Cli",
+        "path": null,
+        "rev": "9fa0fa47ad078749f0fb4d8de1ba707bf5bdda01",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover/lean4-cli"
+      }
+    ]
+  },
+  {
+    "file": "locks/leanprover--cslib@8279282593a9c0903f6632ff173309b06808747f/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.38.0-rc1"
+  },
+  {
+    "file": "locks/leanprover--doppio@83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47/kraken/f354d1e3/lake-manifest.json",
+    "kind": "lake",
+    "packages": []
+  },
+  {
+    "file": "locks/leanprover--doppio@83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47/kraken/f354d1e3/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.37.0"
+  },
+  {
+    "file": "locks/leanprover--doppio@83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47/lake-manifest.json",
+    "kind": "lake",
+    "packages": [
+      {
+        "inputRev": "e3f386afa3429c9cae6e8f1280710eb23a120683",
+        "name": "\u00abcon-leche\u00bb",
+        "path": null,
+        "rev": "e3f386afa3429c9cae6e8f1280710eb23a120683",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover/con-leche"
+      },
+      {
+        "inputRev": null,
+        "name": "Kraken",
+        "path": null,
+        "rev": null,
+        "subDir": null,
+        "type": "path",
+        "url": null
+      }
+    ]
+  },
+  {
+    "file": "locks/leanprover--doppio@83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.37.0"
+  },
+  {
+    "file": "locks/leanprover--lean4@4b0b4e960f459d46bcc702df65fcda065cba602f/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "build/release/stage1"
+  },
+  {
+    "file": "locks/openai--NavierStokesAndEuler@f9e8bc5b38b6e212696e8a30e3e91517af887bbd/lake-manifest.json",
+    "kind": "lake",
+    "packages": [
+      {
+        "inputRev": "v4.34.0-rc2",
+        "name": "Comparator",
+        "path": null,
+        "rev": "19e111e2141cf333c7daff0f64c5f24acc91dd2e",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover/comparator.git"
+      },
+      {
+        "inputRev": "v4.34.0-rc2",
+        "name": "mathlib",
+        "path": null,
+        "rev": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/mathlib4.git"
+      },
+      {
+        "inputRev": "master",
+        "name": "lean4export",
+        "path": null,
+        "rev": "cacf989bd75f608700820f6afc595f32e7a99a4d",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover/lean4export"
+      },
+      {
+        "inputRev": "main",
+        "name": "plausible",
+        "path": null,
+        "rev": "d9598f07b1bc701f1e3aae163d2681c1fd978793",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/plausible"
+      },
+      {
+        "inputRev": "main",
+        "name": "LeanSearchClient",
+        "path": null,
+        "rev": "ba67e212be1197b84c1f1f6299488a10a3002713",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/LeanSearchClient"
+      },
+      {
+        "inputRev": "main",
+        "name": "importGraph",
+        "path": null,
+        "rev": "d8823026ac7ef130c253089d95685f9877b95323",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/import-graph"
+      },
+      {
+        "inputRev": "main",
+        "name": "proofwidgets",
+        "path": null,
+        "rev": "a8acbfd87375ff4abe14ce09db5b7664d383bc7f",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/ProofWidgets4"
+      },
+      {
+        "inputRev": "master",
+        "name": "aesop",
+        "path": null,
+        "rev": "18889deb9e83ea7420ef51c160d6f88552e744e3",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/aesop"
+      },
+      {
+        "inputRev": "master",
+        "name": "Qq",
+        "path": null,
+        "rev": "507746ab8f4b643ccdacb2ec4cdb5853fa9f8ab3",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/quote4"
+      },
+      {
+        "inputRev": "main",
+        "name": "batteries",
+        "path": null,
+        "rev": "d54dddc581e08be364c278052863524bff7a99a9",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover-community/batteries"
+      },
+      {
+        "inputRev": "v4.34.0-rc2",
+        "name": "Cli",
+        "path": null,
+        "rev": "ab3a82db9fea14cf0fd7f5a2de650f4b534640af",
+        "subDir": null,
+        "type": "git",
+        "url": "https://github.com/leanprover/lean4-cli"
+      }
+    ]
+  },
+  {
+    "file": "locks/openai--NavierStokesAndEuler@f9e8bc5b38b6e212696e8a30e3e91517af887bbd/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.34.0-rc2"
+  },
+  {
+    "file": "locks/zksecurity--leap@a21634ceae28f243e55c3d7245620016b5c67509/kernel/Cargo.lock",
+    "kind": "cargo",
+    "packages": [
+      {
+        "checksum": "d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56",
+        "name": "arrayvec",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.7.8"
+      },
+      {
+        "checksum": "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53",
+        "name": "autocfg",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.5.1"
+      },
+      {
+        "checksum": "6d9e454fc11f76977dc803893aff6304ed33d6a26efae8696573bea74baa27ae",
+        "name": "blake3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.8.7"
+      },
+      {
+        "checksum": "95832e849adfb21180ccb6826a99da14e5d266ae5c2e668e1602cf234f153797",
+        "name": "bytemuck",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.25.2"
+      },
+      {
+        "checksum": "375989decec1a0fa424442bed520fa12ede43a48475ce8c7417d2c69b32b5f6b",
+        "name": "cc",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.11.0"
+      },
+      {
+        "checksum": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
+        "name": "cfg-if",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.0.5"
+      },
+      {
+        "checksum": "3d52eff69cd5e647efe296129160853a42795992097e8af39800e1060caeea9b",
+        "name": "constant_time_eq",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.4.2"
+      },
+      {
+        "checksum": "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566",
+        "name": "cpufeatures",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.3.1"
+      },
+      {
+        "checksum": "1c66915cc5391097de7a2b0b972e8505aa33c0df401fd3a6811dbdb32881ba48",
+        "name": "find-msvc-tools",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.1.15"
+      },
+      {
+        "checksum": null,
+        "name": "leap-kernel",
+        "source": null,
+        "version": "0.1.0"
+      },
+      {
+        "checksum": "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a",
+        "name": "libc",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.2.191"
+      },
+      {
+        "checksum": "6a45a52f43e1c16f667ccfe4dd8c85b7f7c204fd5e3bf46c5b0db9a5c3c0b8e9",
+        "name": "libmimalloc-sys",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.1.49"
+      },
+      {
+        "checksum": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+        "name": "memchr",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "2.8.3"
+      },
+      {
+        "checksum": "2d4139bb28d14ad1facf21d5eb8825051b326e172d216b39f6d31df53cc97862",
+        "name": "mimalloc",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.1.52"
+      },
+      {
+        "checksum": "c89e69e7e0f03bea5ef08013795c25018e101932225a656383bd384495ecc367",
+        "name": "num-bigint",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.4.8"
+      },
+      {
+        "checksum": "7ce2d95d4b3734dc35aa2f45e1aa22cd416814592a4f9d9205e11affd5b8e10b",
+        "name": "num-integer",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.1.47"
+      },
+      {
+        "checksum": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841",
+        "name": "num-traits",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "0.2.19"
+      },
+      {
+        "checksum": "6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d",
+        "name": "rustc-hash",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "2.1.3"
+      },
+      {
+        "checksum": "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba",
+        "name": "shlex",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "2.0.1"
+      },
+      {
+        "checksum": "d0d5d4b1981b8bbbb7aed204cae5726d683d5d6ac7e74ec54122ea28f315e7c8",
+        "name": "smallvec",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "version": "1.16.4"
+      }
+    ]
+  },
+  {
+    "file": "locks/zksecurity--leap@a21634ceae28f243e55c3d7245620016b5c67509/kernel/tests/fixtures/lean-toolchain",
+    "kind": "lean-toolchain",
+    "selector": "leanprover/lean4:v4.38.0-rc1"
+  }
+]
