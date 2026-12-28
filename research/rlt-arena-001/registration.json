@@ -1,0 +1,163 @@
+{
+  "id": "RLT-ARENA-001",
+  "revision": 0,
+  "date": "2026-12-28",
+  "status": "PHASE_0_REGISTERED_PENDING_REVIEW",
+  "authorized_scope": "Phase 0 documentation and read-only source inspection only",
+  "arena": {
+    "repository": "leanprover/lean-kernel-arena",
+    "fork": "thinkthoughts/lean-kernel-arena",
+    "commit": "e0ebad7605c60fb0e98ad1a9e5e27d8d610ddc17",
+    "tree": "bd96bbcbb98602566eafa3d9926deca9c3577526",
+    "license": "Apache-2.0",
+    "results_version": 3,
+    "test_cache_version": 1,
+    "normalization_instructions_per_second": 6000000000
+  },
+  "pins": {
+    "rlt": {
+      "repository": "thinkthoughts/rlt",
+      "commit": "6514e29a59e2805b7feded176763318afe05b1d5"
+    },
+    "rlt_rv_overview": {
+      "repository": "thinkthoughts/rlt-rv",
+      "commit": "8ef775a67e7566d91495e47e5fdaacd7d3fd1776"
+    },
+    "rlt_rv_implementation": {
+      "repository": "thinkthoughts/rlt-rv",
+      "commit": "5b8a95e3541be478cee18e3a52305681daa41641"
+    },
+    "doppio_baseline": {
+      "repository": "thinkthoughts/doppio",
+      "commit": "519cff12133ef034313107a7b46c8822be52f905"
+    },
+    "doppio_reconciliation": {
+      "repository": "thinkthoughts/doppio",
+      "commit": "5055a3fd3e2a03aa223c1fed08970adaa2f82562"
+    },
+    "doppio_hc_candidate": {
+      "repository": "thinkthoughts/doppio",
+      "commit": "4c580b2c95d3cc021dc0ce5002bd9489f12949d9"
+    },
+    "historical_con_leche": {
+      "repository": "leanprover/con-leche",
+      "commit": "e3f386afa3429c9cae6e8f1280710eb23a120683"
+    },
+    "mathlib": {
+      "repository": "leanprover-community/mathlib4",
+      "commit": "59eeb892afd065d2c2235b764388c2ea2f47e00b",
+      "ref": "v4.38.0-rc1",
+      "timeout_seconds": 4120
+    }
+  },
+  "checker_roster": [
+    {
+      "id": "official",
+      "source": "https://github.com/leanprover/lean4",
+      "rev": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "ref": "v4.38.0-rc1",
+      "role": "native baseline; format and benign-prelude limits",
+      "tier": "core",
+      "threads": 1,
+      "config": "checkers/official.yaml",
+      "config_git_blob_sha1": "5c28f80f1d3e227e42622867e04be4b68f4a4e17"
+    },
+    {
+      "id": "doppio",
+      "source": "https://github.com/leanprover/doppio",
+      "rev": "83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47",
+      "ref": "release-20261224",
+      "binary_sha256": "ad803a392c206e5ace44983dac0fac5e2b6b59371b280e47b41e69c58fa17bfa",
+      "role": "release executable; related to con-leche",
+      "tier": "core",
+      "threads": 1,
+      "config": "checkers/doppio.yaml",
+      "config_git_blob_sha1": "39c55aea7629a04cda4a355518bc7d887b6fae07"
+    },
+    {
+      "id": "con-leche",
+      "source": "https://github.com/leanprover/con-leche",
+      "rev": "2899d8c104009e09bc8eca475e1e6467fdf9aa24",
+      "ref": "master",
+      "role": "Arena verified mode; not Doppio's historical reference pin",
+      "tier": "core",
+      "threads": 8,
+      "config": "checkers/con-leche.yaml",
+      "config_git_blob_sha1": "1699e347a9477e9f299e3bc295ac5dcd3748627d"
+    },
+    {
+      "id": "sokonanoda",
+      "source": "https://github.com/intgrah/sokonanoda",
+      "rev": "273cf2a279ca21e1800efc2bfa458030eae07bf5",
+      "ref": "master",
+      "role": "Nanoda-family implementation; distinct from SDK Nanoda; axiom-allow-all mode",
+      "tier": "extended",
+      "threads": 8,
+      "config": "checkers/sokonanoda.yaml",
+      "config_git_blob_sha1": "33687d2cb45b976974c2db3a10ae857107adc54e"
+    },
+    {
+      "id": "leap-kernel",
+      "source": "https://github.com/zksecurity/leap",
+      "rev": "a21634ceae28f243e55c3d7245620016b5c67509",
+      "ref": "next-4.38",
+      "role": "engine proof does not cover Arena export reader and driver",
+      "tier": "extended",
+      "threads": 8,
+      "config": "checkers/leap-kernel.yaml",
+      "config_git_blob_sha1": "410c716ec58e781381a87061c1d60cb49500c226"
+    },
+    {
+      "id": "soulgem",
+      "source": "https://github.com/gonercat/soulgem",
+      "rev": "31be91f38ef539481fae63c11d6402224c9e0091",
+      "ref": "v0.2.5",
+      "role": "binary theorem; UNPROVED diagnostics and axiom scope must be retained",
+      "tier": "extended",
+      "threads": 8,
+      "config": "checkers/soulgem.yaml",
+      "config_git_blob_sha1": "e7bd07085e670fa919b3769ec54e68ae9e6725ba"
+    }
+  ],
+  "inventory": {
+    "path": "SOURCE-ROSTER.json",
+    "checker_yaml_count": 42,
+    "test_yaml_count": 209,
+    "expanded_test_roster": "not generated; Stage A0 requires source-locked expansion and independent review before any checker execution"
+  },
+  "phase_gates": [
+    {
+      "id": "001A",
+      "title": "Benchmark reproduction",
+      "status": "BLOCKED_PENDING_APPROVAL"
+    },
+    {
+      "id": "001B",
+      "title": "Benchmark assurance audit",
+      "status": "BLOCKED_PENDING_A_AND_APPROVAL"
+    },
+    {
+      "id": "001C",
+      "title": "RLT-RV evidence integration",
+      "status": "BLOCKED_PENDING_B_AND_APPROVAL"
+    },
+    {
+      "id": "001D",
+      "title": "Native RLT compatibility",
+      "status": "BLOCKED_PENDING_C_AND_APPROVAL"
+    },
+    {
+      "id": "001E",
+      "title": "Qualified upstream contribution",
+      "status": "BLOCKED_PENDING_D_AND_APPROVAL"
+    }
+  ],
+  "performance": {
+    "small_corpus_max_bytes": 10485760,
+    "mathlib_separate": true,
+    "repeat_count": 5,
+    "comparisons": "median instruction counts over five successful, matched, non-multiplexed user-space PMU measurements; wall/CPU/RSS separate; no fabricated counts; historical ratio hypothesis 73x, not threshold",
+    "no_cloud_provisioning": true
+  },
+  "no_results": true
+}

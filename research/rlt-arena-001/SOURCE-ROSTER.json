@@ -1,0 +1,1567 @@
+{
+  "arena_commit": "e0ebad7605c60fb0e98ad1a9e5e27d8d610ddc17",
+  "git_tree_sha1": "bd96bbcbb98602566eafa3d9926deca9c3577526",
+  "scope": "all test and checker YAML definitions plus selected interfaces; source files only, not generated inputs or results",
+  "files": [
+    {
+      "path": ".github/workflows/build-and-deploy.yml",
+      "git_blob_sha1": "31f79fe58e79aa8840670d471e10c5d8fd0f9ba8",
+      "size": 18865,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/aitp-binary.yaml",
+      "git_blob_sha1": "9b5ccbc2546a6a9fc72def092157e6dc9e97bf68",
+      "size": 706,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/aitp.yaml",
+      "git_blob_sha1": "5d5b12eeb7a14b9788b5224bcbc2ab67be36bd35",
+      "size": 887,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/apex-lean.yaml",
+      "git_blob_sha1": "d303cbf78a79ca8f4decfcb25a4ca4b7b2a04683",
+      "size": 720,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/bean.yaml",
+      "git_blob_sha1": "7693f9a5f57f322c1d1e628aa724d9b8fe9c5c9b",
+      "size": 6464,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/bee-lean.yaml",
+      "git_blob_sha1": "36ac9bfc7e2fbdd684d122a31f6a10cece74ecb0",
+      "size": 1966,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/blean.yaml",
+      "git_blob_sha1": "c06686c8db84a9b3ad977f62d0dd5bdf54e0a770",
+      "size": 1141,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/con-agua.yaml",
+      "git_blob_sha1": "f44a496f0bdd6f954a3267bc2995d892e96408dc",
+      "size": 2138,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/con-leche.yaml",
+      "git_blob_sha1": "1699e347a9477e9f299e3bc295ac5dcd3748627d",
+      "size": 969,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/con-panqueque.yaml",
+      "git_blob_sha1": "65cd05e1f95b60f35ec65f28f2e43198c26a7ff6",
+      "size": 2280,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/con-ron.yaml",
+      "git_blob_sha1": "bda36d0229a77a79157e420ecab4b06e2665e7ff",
+      "size": 3169,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/corn.yaml",
+      "git_blob_sha1": "efdf6f1be7dd31611792b347a7e706f2c817f965",
+      "size": 634,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/diesis-largo.yaml",
+      "git_blob_sha1": "114b2f08922f42ce9bf8d676c7520dc5d2cb78c6",
+      "size": 3421,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/diesis.yaml",
+      "git_blob_sha1": "9a8fde83ebfc261162fc547e49eda4920fc1fbdb",
+      "size": 2428,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/doppio.yaml",
+      "git_blob_sha1": "39c55aea7629a04cda4a355518bc7d887b6fae07",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/gruszka.yaml",
+      "git_blob_sha1": "99964b5a4fbb94276525838e9bb7271f8e93fea6",
+      "size": 2901,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/hyperlean.yaml",
+      "git_blob_sha1": "5a5bc7cc244388be920578a237becedacb550ea6",
+      "size": 2789,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/kefir-wasm.yaml",
+      "git_blob_sha1": "eda6cf43a88d5e19c51349f71a6c9ed88f4bb154",
+      "size": 1148,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/kefir.yaml",
+      "git_blob_sha1": "6ab16450779b73a0466d5985d2852947c947d0f0",
+      "size": 916,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/lean-ember.yaml",
+      "git_blob_sha1": "91019a164930a9170df80e753fe5775464efbf33",
+      "size": 859,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/lean-jl.yaml",
+      "git_blob_sha1": "4c6b01bf8d987667fae0149d41b9a85d7724be38",
+      "size": 435,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/lean-meat.yaml",
+      "git_blob_sha1": "3d4345cc8fe13eb4bd21de49db06944ef54a3cb4",
+      "size": 654,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/leanox.yaml",
+      "git_blob_sha1": "2348b663f04e3547be2fcc15ad7b8036faba3538",
+      "size": 1177,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/leap-kernel.yaml",
+      "git_blob_sha1": "410c716ec58e781381a87061c1d60cb49500c226",
+      "size": 6617,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/lojok.yaml",
+      "git_blob_sha1": "7b91a92778a013f03493971b3dab234377956470",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/mean.yaml",
+      "git_blob_sha1": "4e3792077553803233d276edb87b59e6a10b166a",
+      "size": 6733,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/metalean-safe-fast.yaml",
+      "git_blob_sha1": "ddd676d058e404ac43f7cf90c567b4940c69d5b3",
+      "size": 779,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/metalean-unsafe-fast.yaml",
+      "git_blob_sha1": "976eafa42a1c3399d617e45737177235b1d5472c",
+      "size": 839,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/nano-lean.yaml",
+      "git_blob_sha1": "6415bb15f8616024f5925f18f1fa642baee58575",
+      "size": 305,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/official-nightly.yaml",
+      "git_blob_sha1": "c82cc7e99893b90f982cfa7b5e2a82deb947817e",
+      "size": 979,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/official.yaml",
+      "git_blob_sha1": "5c28f80f1d3e227e42622867e04be4b68f4a4e17",
+      "size": 1102,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/orleans.yaml",
+      "git_blob_sha1": "9640e8db690f8f210473b76dac8d61bcf2958e31",
+      "size": 2462,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/pestka.yaml",
+      "git_blob_sha1": "33f53b27379f0d6d368d46169d8eee1cfe0aa703",
+      "size": 3375,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/pluplu.yaml",
+      "git_blob_sha1": "76b5451d68a1f4e8de8e9d208a56ec4924f924f2",
+      "size": 610,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/rpylean.yaml",
+      "git_blob_sha1": "b04cac4a662cefc91d7ec6bb976b4045bb3ccb75",
+      "size": 540,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/sedno.yaml",
+      "git_blob_sha1": "571f88f0e677bde6344c74da18ee0fecf7541736",
+      "size": 2553,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/serit.yaml",
+      "git_blob_sha1": "6514c3afabd6e9e0a9be1d9a481bce94c1e06c48",
+      "size": 1645,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/sieve.yaml",
+      "git_blob_sha1": "010d3fe791b0572d9166eac535d26418283b87d6",
+      "size": 3829,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/slean.yaml",
+      "git_blob_sha1": "03196d911205d4d5c2bc27ca1426572f5bbbeebe",
+      "size": 4278,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/sokonanoda.yaml",
+      "git_blob_sha1": "33687d2cb45b976974c2db3a10ae857107adc54e",
+      "size": 544,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/soulgem.yaml",
+      "git_blob_sha1": "e7bd07085e670fa919b3769ec54e68ae9e6725ba",
+      "size": 1147,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/sprigpi.yaml",
+      "git_blob_sha1": "c602fda38f3525ea809cd4b78883269028e078d3",
+      "size": 605,
+      "mode": "100644"
+    },
+    {
+      "path": "checkers/taut-lean.yaml",
+      "git_blob_sha1": "4ebd2069a8033676bc5ac7ea22bd7429b86d0543",
+      "size": 1563,
+      "mode": "100644"
+    },
+    {
+      "path": "flake.lock",
+      "git_blob_sha1": "23f6f20b50699cfea7ed7e4d672f7207dd483bae",
+      "size": 564,
+      "mode": "100644"
+    },
+    {
+      "path": "flake.nix",
+      "git_blob_sha1": "1640bf5f0d8c73123bc7eaff9daf7efe1974e388",
+      "size": 1282,
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha1": "813da297567374691eaae7a88739dbbefd2afdfd",
+      "size": 9160,
+      "mode": "100644"
+    },
+    {
+      "path": "lka.py",
+      "git_blob_sha1": "076d6faec5b6996feaacb2f234c0e42b2eb77fd1",
+      "size": 134054,
+      "mode": "100755"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha1": "56ecbab70cb954eace4b81f320cc29736e8b4f03",
+      "size": 17417,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/checker.json",
+      "git_blob_sha1": "a78442285698f97c791fe8ed3460099d94aaf789",
+      "size": 4234,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/test.json",
+      "git_blob_sha1": "4eec0a237bce679fb138584b8458efb22ccc27da",
+      "size": 5551,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-bool-swapped-beq-false.yaml",
+      "git_blob_sha1": "97343a821c669d0129aabbc739889be15d8be071",
+      "size": 531,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-beq-false.yaml",
+      "git_blob_sha1": "1bd394b520b400146878149f616aaba56df430c4",
+      "size": 513,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-div-false.yaml",
+      "git_blob_sha1": "167f2b57b0bbcfeb944b6aaaf87fe4be27468bff",
+      "size": 499,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-gcd-false.yaml",
+      "git_blob_sha1": "9fceda635381368b60b9a6d2de57fd7439de88b8",
+      "size": 503,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-land-false.yaml",
+      "git_blob_sha1": "294058d54b8be724c4818e9d81d54e039c966467",
+      "size": 503,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-mod-false.yaml",
+      "git_blob_sha1": "c804067a054e7ef80bf750d5a59bd03f6b2865dd",
+      "size": 499,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-mul-false.yaml",
+      "git_blob_sha1": "f23eaba20321349412d10fe77721216828e512d4",
+      "size": 499,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-pow-false.yaml",
+      "git_blob_sha1": "6a7ecbd8483d4946c04eafd664eddbc4dbab5bc2",
+      "size": 499,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-shiftleft-false.yaml",
+      "git_blob_sha1": "089cd1e42ff026e2e03a6ba41fefb35413a5d8c3",
+      "size": 513,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-sub-false.yaml",
+      "git_blob_sha1": "df70fc863a2968f3dc2677ce4d3b7c5498f42f2b",
+      "size": 499,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-nat-xor-false.yaml",
+      "git_blob_sha1": "60e80ea4a2e95396b0a8faae1832b19a7257fecf",
+      "size": 501,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-quot-def-prereq.yaml",
+      "git_blob_sha1": "2f0b996eb657a23a2ba0e2e78070b02b3f6acf67",
+      "size": 493,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/forged-quot-mk-axiom-prereq.yaml",
+      "git_blob_sha1": "f9a5177b2bf40a0df7d207ea2dd0bd4e462d6504",
+      "size": 599,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-add-native.yaml",
+      "git_blob_sha1": "274aa188c51c7a3d9c9bce8ccecfba14d698abfa",
+      "size": 1012,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-as-axiom-lit.yaml",
+      "git_blob_sha1": "028341354097c8abb3dadff60dc35d70f7f897ba",
+      "size": 495,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-as-def-lit.yaml",
+      "git_blob_sha1": "5e0f69a0d00a08b015266cee032e958e28cfc6f2",
+      "size": 484,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-in-prop-lit.yaml",
+      "git_blob_sha1": "582a082c5b0b26e36d02c3951eced70fb8023504",
+      "size": 503,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-lor-sampled.yaml",
+      "git_blob_sha1": "4b52b2dfbbe1cb509e9e8bcb0840e18c682eb2cd",
+      "size": 1048,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-one-ctor-lit.yaml",
+      "git_blob_sha1": "76cd83b2d852f1760efe518f68676b3b58d96763",
+      "size": 489,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-swapped-ctor-order-lit.yaml",
+      "git_blob_sha1": "df01f2477b3d02c19778d0bc0b63cbe7fbf7c30e",
+      "size": 510,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-univ-poly-lit.yaml",
+      "git_blob_sha1": "a42f7436b4129b899d22a9548556931b204c3301",
+      "size": 500,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-wrong-ctor-names-lit.yaml",
+      "git_blob_sha1": "7609721e6855db5633bc5b0a0d29ca8dff570871",
+      "size": 490,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/nat-zero-ctors-lit.yaml",
+      "git_blob_sha1": "aa2e2973afa85c262a181bdd23381a020e07ff5b",
+      "size": 516,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/str-empty-type-lit.yaml",
+      "git_blob_sha1": "167ffbf130d3082010f7e02571d7830d0e545f29",
+      "size": 520,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/str-wrong-ctor-lit.yaml",
+      "git_blob_sha1": "cba853966baac13edb3874a2c2ea339106479f12",
+      "size": 504,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/unsafe-nat-false.yaml",
+      "git_blob_sha1": "59110194aac1b8736d75a6770450d748e427ad8e",
+      "size": 1078,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bad-prelude/unsafe-string-false.yaml",
+      "git_blob_sha1": "e4f9ced6fec6a12e886fbf6e24228b5e745bba52",
+      "size": 1022,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/anonymous-name-bool.yaml",
+      "git_blob_sha1": "35be0d99a1b2325f3dde7859e6a836da87be763c",
+      "size": 1746,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/anonymous-name-nat-ble.yaml",
+      "git_blob_sha1": "3d436a7e2f11a67fc84934aab6a2b453ce3110a3",
+      "size": 1804,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/anonymous-name-quot-lift.yaml",
+      "git_blob_sha1": "abcf671ab75fc302c0156377cea5b27217c2f743",
+      "size": 1824,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/binder-local-reuse-deferred.yaml",
+      "git_blob_sha1": "e4e951684e8482d8d13afc3af78d71568f5b7c83",
+      "size": 2088,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/binder-local-reuse-value.yaml",
+      "git_blob_sha1": "e7036b815561eda29b64c511394866a407c78631",
+      "size": 2556,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/binder-local-reuse.yaml",
+      "git_blob_sha1": "cd901c9d2e1f551cd11e0e34fb35ab2acb0bfa03",
+      "size": 1912,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/bvar-index-overflow.yaml",
+      "git_blob_sha1": "7cf866b196456710b33e8721ab6453629bac5c3c",
+      "size": 1144,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/closure-level-subst.yaml",
+      "git_blob_sha1": "47d56abfd61f09040516b37382ee190720e7bbd9",
+      "size": 1452,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/const-level-arity.yaml",
+      "git_blob_sha1": "e147012c54052824e0d8e49550f16354b1168cd4",
+      "size": 1142,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/constlevels.yaml",
+      "git_blob_sha1": "69f5af8c632d74398e9abf2835fdd8393a67141b",
+      "size": 724,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/ctor-num-fields.yaml",
+      "git_blob_sha1": "ac290b3609f39d26fbbf155e8391ae1f576393f2",
+      "size": 493,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/ctor-type-lambda.yaml",
+      "git_blob_sha1": "50663ad98353484cb25809f2f939ec1b2849bbb8",
+      "size": 912,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/def-undeclared-universe-imax.yaml",
+      "git_blob_sha1": "38ed94737a309a09f4aaebc90d2e97428ae36238",
+      "size": 1314,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/def-undeclared-universe-sort.yaml",
+      "git_blob_sha1": "445fe5a19b27438f9895a6570dfd85b3f2365f7c",
+      "size": 1656,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/def-undeclared-universe.yaml",
+      "git_blob_sha1": "c9ac6c2c4e0ce7ed9de63e862e217cc2196f232e",
+      "size": 1621,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/eta-ctor-alias.yaml",
+      "git_blob_sha1": "81d575e5f681ec7fe30aa0e7c59af53c20e4445a",
+      "size": 712,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/host-name-shadow.yaml",
+      "git_blob_sha1": "48c59c135353b19dadc1b461c85a363fc324c825",
+      "size": 987,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/inductive-forged-all.yaml",
+      "git_blob_sha1": "42c90f293f16ce98ad5e670d735c8edfef4cb928",
+      "size": 1198,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/inductive-split-all.yaml",
+      "git_blob_sha1": "8c89b3d20769bafadd6b8e33785bf5774baa9895",
+      "size": 1962,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/inductive-universe-offset.yaml",
+      "git_blob_sha1": "7137ecf336f7fda5212fe044529d021560793395",
+      "size": 2009,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/k-rec-conv.yaml",
+      "git_blob_sha1": "d71ce47cfc6909b8965db16ec2efcaa8e472de6f",
+      "size": 399,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/k-rec-nested-type-index.yaml",
+      "git_blob_sha1": "fa127566bd2daa5cd565310381a8f046f822403d",
+      "size": 1083,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/large-elim-index-occurs.yaml",
+      "git_blob_sha1": "ca8a14457698be711750c94c5b7ed710b503a4b5",
+      "size": 1412,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/large-elim-param.yaml",
+      "git_blob_sha1": "172594316e540daca2e4682939fc964e48373928",
+      "size": 873,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/large-elim-prop-bool.yaml",
+      "git_blob_sha1": "44ef57ece9b6cf21789d036a8241d1a44643907a",
+      "size": 624,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/level-imax-as-max.yaml",
+      "git_blob_sha1": "343d94b31eaba8f5e2af54543a6394b796bb112a",
+      "size": 1487,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/level-imax-leq.yaml",
+      "git_blob_sha1": "99956e5c01bbfcb4799065b7f8b17bfc659c58a6",
+      "size": 794,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/level-imax-normalization.yaml",
+      "git_blob_sha1": "6ca59c7fb28f73602e4faf9d3f7db9f53a75ce01",
+      "size": 827,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/loose-bvar-value.yaml",
+      "git_blob_sha1": "a50d037fe838f67d09a610c591afb6b5a8fbc047",
+      "size": 1358,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nat-div-zero.yaml",
+      "git_blob_sha1": "7e2a2dbb791700be1eaa2a2a6a81129b08c4859c",
+      "size": 975,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nat-log2-not-native-bad.yaml",
+      "git_blob_sha1": "66bee5ef70af513ffa581093ba770b654643b7e0",
+      "size": 1441,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nat-log2-not-native.yaml",
+      "git_blob_sha1": "7aeb57718d6ec981bc858c443e4c29b43096e5c9",
+      "size": 672,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nat-pow-huge.yaml",
+      "git_blob_sha1": "5885f64bccaadfb242fd854799efd124c58554f8",
+      "size": 981,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nat-pow-size.yaml",
+      "git_blob_sha1": "9e9ff34d4cc024440db52f672390943d81fff9d6",
+      "size": 728,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nat-rec-k-lie.yaml",
+      "git_blob_sha1": "e221d508c404fb6a4eb9083211504aa01a1f2b13",
+      "size": 593,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nat-rec-rules.yaml",
+      "git_blob_sha1": "586c776e00abb882b9540e772a350ccf5961bbef",
+      "size": 975,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nat-shift-huge.yaml",
+      "git_blob_sha1": "087a879ba9be401cacb4b45f8bc09422041fd55a",
+      "size": 858,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nested-in-nonuniform.yaml",
+      "git_blob_sha1": "01e8a310063f411315461eaa3d64611887dc0b45",
+      "size": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nested-in-prop-container.yaml",
+      "git_blob_sha1": "ba3bd2769806280bdda23568c83799c7addad8da",
+      "size": 1682,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nested-name-capture.yaml",
+      "git_blob_sha1": "c54e6c1a4e867de04a6290114eeded36eb199f81",
+      "size": 1611,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nested-negative.yaml",
+      "git_blob_sha1": "d55bb46d2bf37c24cebb0b05dfab5eed011b011f",
+      "size": 2300,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nested-rec-hijack.yaml",
+      "git_blob_sha1": "2b31572d7df0f68746bd5d91e9254953f30e497f",
+      "size": 1544,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/nested-rec-rule-nfields.yaml",
+      "git_blob_sha1": "30a8b9aa553a98c033294c591b3fef0c8131c865",
+      "size": 880,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/open-term-cache-context.yaml",
+      "git_blob_sha1": "8fcd5038b9a4b3072e77435c0e82d820134ef211",
+      "size": 1163,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/orphan-ctor-existing.yaml",
+      "git_blob_sha1": "93868ba66ca332820e3fe35d1ee2431f109a5174",
+      "size": 1464,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/orphan-rec.yaml",
+      "git_blob_sha1": "3648a8988bbc70a09f56b5425879d74e39769bf4",
+      "size": 2068,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/pi-closure-context.yaml",
+      "git_blob_sha1": "b27559b6771ec33901ce8b45de61b0b5e7cbfd2e",
+      "size": 1046,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/proj-non-structure.yaml",
+      "git_blob_sha1": "39b3ddf3f4e3a760cec0b81558ea45449b83d12d",
+      "size": 431,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/proj-of-imax-prop.yaml",
+      "git_blob_sha1": "005295a80f03f16ee1a5556c39ad69773524dd2a",
+      "size": 1003,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/proj-of-param-prop.yaml",
+      "git_blob_sha1": "9dd255e6b707f3b4ce5de6bacc76059d46a56e84",
+      "size": 1392,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/proj-type-name-mismatch.yaml",
+      "git_blob_sha1": "97c502584c6daa9e3a4d88f34e91d5173f448e6c",
+      "size": 1867,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/quot-bad-type.yaml",
+      "git_blob_sha1": "c2e3ed9d7cea5b35ff8b9264e7b3ad01a6cf2387",
+      "size": 1117,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/rec-k-lie.yaml",
+      "git_blob_sha1": "a685551a8d72d33009a20fb9afdda3248b8588aa",
+      "size": 604,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/rec-rule-ill-founded.yaml",
+      "git_blob_sha1": "a43c9ad3e3914276c4ab5ad820946f63a32d6541",
+      "size": 1751,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/rec-rule-wrong-arg.yaml",
+      "git_blob_sha1": "f137e8cce78cc19d7ad7e7c6082f05f55d2017fb",
+      "size": 815,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/str-lit-utf8-bad.yaml",
+      "git_blob_sha1": "1830fffc8daa6093081f30194ba32592505f173b",
+      "size": 606,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/str-lit-utf8.yaml",
+      "git_blob_sha1": "f59db9ab3850c76e587c2b3450e6386c4c136d2a",
+      "size": 570,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/string-fold-instance.yaml",
+      "git_blob_sha1": "f46f948076a168e1d59eed74007b24329f733487",
+      "size": 1235,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/unit-eta-cache-inductive.yaml",
+      "git_blob_sha1": "d7cd39222b8c3405970404d484a7507abf9ac8ee",
+      "size": 889,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/bugs/unit-rec-rule.yaml",
+      "git_blob_sha1": "d90aa9b51b9799d404cecc1103cda8f81f02156d",
+      "size": 1090,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/cedar.yaml",
+      "git_blob_sha1": "3beb1022e4f6c3fc1691367280563c64a2dbaaf5",
+      "size": 638,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/con-leche.yaml",
+      "git_blob_sha1": "3f1e131e38dc8e244e6e95f27a2636b01ce67d02",
+      "size": 1043,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/let-value-type-mismatch.yaml",
+      "git_blob_sha1": "02e64bfc5fe19fbab5302cb7aaf46ea0983b2ad6",
+      "size": 884,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/level-index-out-of-order.yaml",
+      "git_blob_sha1": "73461ff093aa17bba6cf3957d507671a7af93ff0",
+      "size": 640,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/nested-arg-names-ctor.yaml",
+      "git_blob_sha1": "63ab8026d8e6ca7c18173fb6f6c58da11b6cc0a3",
+      "size": 1479,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/nested-arg-under-var-head.yaml",
+      "git_blob_sha1": "dda4388e6aa8dc088919eafe88e41a8458087029",
+      "size": 2028,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/nested-duplicate-aux.yaml",
+      "git_blob_sha1": "f04a23b5dfae504b9a2f16a3698e6315f5ec20f8",
+      "size": 1299,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/nested-nonuniform-param.yaml",
+      "git_blob_sha1": "9d1982ab0e8cf96c13bd44d1b17f01c7e844462b",
+      "size": 1958,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/nested-redex-aux.yaml",
+      "git_blob_sha1": "2a96fa9ad6566a6d626c4ae44ced660746ffa740",
+      "size": 1046,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/positivity-whnf.yaml",
+      "git_blob_sha1": "9270e415fe27546ffd4de48d66c78b51b1a027d6",
+      "size": 816,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/proof-param-swap.yaml",
+      "git_blob_sha1": "a78ea0313b7018d9e9ef854b8bddf0d770d65691",
+      "size": 221,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/sparse-name-index.yaml",
+      "git_blob_sha1": "cc4074a46a75af8dc83451d84b6c62f1820628a7",
+      "size": 693,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/corner-cases/vanishing-occurrence.yaml",
+      "git_blob_sha1": "f02360663d038261a4749f21c01f3c68e2f78db6",
+      "size": 1417,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/cslib.yaml",
+      "git_blob_sha1": "0d26492ab909a1d050b569b6877a60f1116fbe32",
+      "size": 268,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/init-prelude.yaml",
+      "git_blob_sha1": "068db20f7404fb429bd8fd6f1e1eda23fad74197",
+      "size": 139,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/init.yaml",
+      "git_blob_sha1": "72997a59bbcbb3d15724e04718b7eedf54a57528",
+      "size": 528,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/lean-toolchain",
+      "git_blob_sha1": "eca8f503b8a0fbc9a4e47973bd2051ef62eed2cc",
+      "size": 29,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/mathlib.yaml",
+      "git_blob_sha1": "49f4732676be32d3f787f2aa7e9c1790754eb78e",
+      "size": 515,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/navier-stokes-euler.yaml",
+      "git_blob_sha1": "7d5ed1b7de6c1ef120f5b108cd51071a947c44c8",
+      "size": 1111,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/anonymous-name-def.yaml",
+      "git_blob_sha1": "b9e46cd9d7330f7b06c36c8bb8ad522c593e12a1",
+      "size": 984,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/extra-rec.yaml",
+      "git_blob_sha1": "f55786102f22468ac102e4d1e1d728813bee7898",
+      "size": 1499,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/format-version-escaped.yaml",
+      "git_blob_sha1": "4c2e19f5b88c9b72fb07cba6d6ea4415161acd96",
+      "size": 839,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/inductive-type-ill-typed.yaml",
+      "git_blob_sha1": "147d34efb34960c458f8cd970efa3b346426230f",
+      "size": 711,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/inductive-undeclared-universe.yaml",
+      "git_blob_sha1": "314d4caf4863288b4418bbd1015da0b6a6d31417",
+      "size": 1436,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/mutual-index-member.yaml",
+      "git_blob_sha1": "41fed00400adf2cb636fafba6ecdceedfb6f3db6",
+      "size": 1007,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/mutual-structure-member.yaml",
+      "git_blob_sha1": "23968740788542d2c34c1763c66bdfa2be9ce9f3",
+      "size": 996,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/name-invalid-byte.yaml",
+      "git_blob_sha1": "112a4825bf4cbd0284b1d4eaf2eac71de3d4c489",
+      "size": 507,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/name-lone-surrogate.yaml",
+      "git_blob_sha1": "c013bb96eb06f579bc40cc74bf2c09605cf182cb",
+      "size": 524,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/name-utf8-surrogate.yaml",
+      "git_blob_sha1": "061944436796c21efcc47fadafab9fe8c360d981",
+      "size": 552,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/names-same-spelling.yaml",
+      "git_blob_sha1": "9d41854e720f376ba91f1ee607d9b5f7e9bbb9cb",
+      "size": 636,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nat-lit-add-bad.yaml",
+      "git_blob_sha1": "db2dfec6326ff3f9b624167e5e403cc5412b6765",
+      "size": 526,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nat-lit-add.yaml",
+      "git_blob_sha1": "f63db358db56b629e4867cd56db8b36d89357010",
+      "size": 579,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nat-lit-ble.yaml",
+      "git_blob_sha1": "ab74209374b0a26838c4dbe72e51bc17fe78deee",
+      "size": 284,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nat-lit-offset-whnf.yaml",
+      "git_blob_sha1": "c64b674a474072e449467e8c94e1c7379d551a68",
+      "size": 924,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nat-lit-offset.yaml",
+      "git_blob_sha1": "8ad7ac96b69b2ba534e763e5de14e2de92d71734",
+      "size": 1249,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nat-lit-open-op.yaml",
+      "git_blob_sha1": "80e7221437bd93566220b0188e5baa79e1db99ca",
+      "size": 1096,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nat-lit-sub.yaml",
+      "git_blob_sha1": "ba13bb21731627acc8169b57991a4bc65caaaf37",
+      "size": 332,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nat-pow-base-zero-one.yaml",
+      "git_blob_sha1": "85f0c936cf3b83946d259e747508263ec9ae2327",
+      "size": 816,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nested-arg-names-ctor-ill-typed.yaml",
+      "git_blob_sha1": "9b592d01b62148c0e9a9d0fdb05c42f74defbbdc",
+      "size": 1531,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nested-binder-index.yaml",
+      "git_blob_sha1": "44f7f75a23af6ed5e046c7da17fc985b78aee96e",
+      "size": 1010,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nested-container-universe.yaml",
+      "git_blob_sha1": "504a512eb1f2a58f289dd90dff3a808fbfba1426",
+      "size": 985,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nested-empty-container.yaml",
+      "git_blob_sha1": "ad1346c28aa2846ecdc63a090a21f208a484bdbd",
+      "size": 937,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nested-index-type-param.yaml",
+      "git_blob_sha1": "5f25266f064cabb6c73cb0f6e246b5429443f226",
+      "size": 1109,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nested-phantom-ill-typed.yaml",
+      "git_blob_sha1": "9a49d699003dce0c2615d5a2b1fd5784e9cba1f5",
+      "size": 789,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nested-pi-arg-nested.yaml",
+      "git_blob_sha1": "dd34d6b96e9221798a5e35ee32da0d41f3d98c72",
+      "size": 934,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/nested-via-second-mutual.yaml",
+      "git_blob_sha1": "09d47725d82175f37d22187ac6a8c510f7788f6a",
+      "size": 1917,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/opaque-unread-arg-def.yaml",
+      "git_blob_sha1": "3e2c6cb0c2cc92a362cc41ce7c59dba452b3700e",
+      "size": 643,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/opaque-unread-arg.yaml",
+      "git_blob_sha1": "9fd90366a0f2306f4a67b9add33187baa3228ef8",
+      "size": 969,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/orphan-ctor.yaml",
+      "git_blob_sha1": "d0fa34ae6399052217247aa4fe225391bdf06b1d",
+      "size": 1815,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/proj-of-prop.yaml",
+      "git_blob_sha1": "dd03d865adeba6241a6145589d77c4de65c8c287",
+      "size": 895,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/proof-param-ok.yaml",
+      "git_blob_sha1": "ea918987fffac92485130db8c56819ff27b8956c",
+      "size": 241,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/rec-duplicate-level-param.yaml",
+      "git_blob_sha1": "c38811472d4446e30f4e58266774f3cbcc651fc5",
+      "size": 1609,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/rec-k-partial-eta.yaml",
+      "git_blob_sha1": "d0ba60e09a313ca31d950e1e88259fcb6498c8d3",
+      "size": 1503,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-cesu8-surrogate-pair.yaml",
+      "git_blob_sha1": "a8e3163708a61c7914c7fd68e4d6944759fdbd6c",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-escape-bmp.yaml",
+      "git_blob_sha1": "ec5d44cc7c87f6e816c1274b1088d00bf7f87daa",
+      "size": 642,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-escape-short.yaml",
+      "git_blob_sha1": "c2f67793b02c449f8f37880367929e3a3a4aff45",
+      "size": 679,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-escape-surrogate-pair.yaml",
+      "git_blob_sha1": "9a52afdd99b1ea2d7eea5b7d34ddf2a2433c45a3",
+      "size": 681,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-invalid-bytes.yaml",
+      "git_blob_sha1": "fa0612be420530d415f61c653a74b8f2e4a43df7",
+      "size": 639,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-lone-low-surrogates.yaml",
+      "git_blob_sha1": "d5addf3feae76ee1f9b2f5fb98c10bdf3d2b1555",
+      "size": 665,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-lone-surrogate.yaml",
+      "git_blob_sha1": "6eade28ab9d02aae3e06643290effccf1eb4e55f",
+      "size": 534,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-lone-surrogates.yaml",
+      "git_blob_sha1": "d2fe8448e79c610417072116b1cdf62cf69a7022",
+      "size": 657,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-nul.yaml",
+      "git_blob_sha1": "3a716e60d0580ea7b1ce937146abf0f786c5f240",
+      "size": 517,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-overlong.yaml",
+      "git_blob_sha1": "75bf90900af1ae6af7d24b3c3f67793650d947b5",
+      "size": 618,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-reversed-surrogate-pair.yaml",
+      "git_blob_sha1": "a20b6a512d35656eb13ddea4d0f3abec6d1b2b90",
+      "size": 752,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/other/str-utf8-surrogates.yaml",
+      "git_blob_sha1": "fdd448fb64e1fba8181baeee557d1c49a907e878",
+      "size": 685,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/app-lam.yaml",
+      "git_blob_sha1": "ebb76ea3df84d46e032edb1f591a47a106945b37",
+      "size": 986,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/args-before-unfold-tree.yaml",
+      "git_blob_sha1": "180944701114247ee3030d30a45642bce18acd1b",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/args-before-unfold.yaml",
+      "git_blob_sha1": "a1264581d6a98c2e8e1be98bd3513f8adec2e608",
+      "size": 736,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/beta-ladder.yaml",
+      "git_blob_sha1": "cc0418bce60f15f56bcabba6a818168c3c83deea",
+      "size": 673,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/church-numerals.yaml",
+      "git_blob_sha1": "c097baed35e428c6f047adf5f2a616215126203c",
+      "size": 926,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/discarded-argument-chain.yaml",
+      "git_blob_sha1": "6c51380353f12b17ef903c7aae944fcf540526c7",
+      "size": 994,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/discarded-argument-match.yaml",
+      "git_blob_sha1": "1f7addb377b7cc177e69fbc782265cddcc69a85f",
+      "size": 821,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/discarded-argument.yaml",
+      "git_blob_sha1": "3d1e2e8810a9bfa77f662c0ba05b85b54da3fdff",
+      "size": 740,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/folded-constant-first.yaml",
+      "git_blob_sha1": "86008d2750b2dbd6a4c9c3029a1592768f445ba3",
+      "size": 1054,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/folded-constant-last.yaml",
+      "git_blob_sha1": "31900db6860bc1ea42a99505e3f131d18f539bd2",
+      "size": 510,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/fueled-chain.yaml",
+      "git_blob_sha1": "24615aa060526b96d93f78828e4461c3c30271a5",
+      "size": 1312,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/gf3-matrix-product.yaml",
+      "git_blob_sha1": "334580e046a11656ad5702df012cd8c35bef6e09",
+      "size": 1561,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/grind-field-kernel-cancel.yaml",
+      "git_blob_sha1": "936244f1456bf63df5505bc7dedb155417cac2b0",
+      "size": 1059,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/grind-ring-5.yaml",
+      "git_blob_sha1": "1f26b9eea5b745b73509b7a9a53617de62459937",
+      "size": 293,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/identical-nesting.yaml",
+      "git_blob_sha1": "856ca0c5cbe635fb808655d611b00aebb225718a",
+      "size": 823,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/irrelevance-before-evaluation.yaml",
+      "git_blob_sha1": "d0e05555b470139d73628051ead9ca6263c5c641",
+      "size": 790,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/irrelevance-refutes.yaml",
+      "git_blob_sha1": "7f147f8e2fd7ed874c36e6fa2d810cedf0a6d79b",
+      "size": 1634,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/ite-taken-branch-bad.yaml",
+      "git_blob_sha1": "4a0faffaa8ff9d7df3020d402ff21312bd86bddd",
+      "size": 509,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/ite-taken-branch.yaml",
+      "git_blob_sha1": "05652b4ec9fc590b0f780c270814002cbf371905",
+      "size": 1235,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/let-fold.yaml",
+      "git_blob_sha1": "f74bf6ef7f422b953043338e80d99e627e5e4dc2",
+      "size": 1395,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/let-ladder.yaml",
+      "git_blob_sha1": "b70d335df09ef5258fb97b40d6eeea88f0fd876d",
+      "size": 934,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/level-max-imax.yaml",
+      "git_blob_sha1": "be01057a86cab8b3a55f0b63fcab6b395905db4f",
+      "size": 1109,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/loop-unfolded-once-bad.yaml",
+      "git_blob_sha1": "31daa4f3d922ea70bc544f047ca81552ca5c73d5",
+      "size": 699,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/loop-unfolded-once.yaml",
+      "git_blob_sha1": "1e519d232091ad74b3ecdb5634b9ce19b37df24d",
+      "size": 934,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/magma-list-deep-n21.yaml",
+      "git_blob_sha1": "77c2a8dad370ec66595186366b2644cd7d53f735",
+      "size": 742,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/magma-list-deep-n36.yaml",
+      "git_blob_sha1": "2717df221009ea42a6d12bd2939d8ac80b936ebf",
+      "size": 757,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/magma-list-pair-n21.yaml",
+      "git_blob_sha1": "6c53776760f1a55527c32294fa5e3af1f8c76850",
+      "size": 718,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/magma-list-pair-n7.yaml",
+      "git_blob_sha1": "98bddbda1adb30b4e35be1433448171e5d6e7b8e",
+      "size": 716,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/magma-string-n4.yaml",
+      "git_blob_sha1": "a1b9489cc2b7a12895b1ebdc3f737a6818da7284",
+      "size": 760,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/magma-string-pair-n9.yaml",
+      "git_blob_sha1": "c7c04c7bd15056824e51f7a84b710fec152ae987",
+      "size": 783,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/many-universe-instances.yaml",
+      "git_blob_sha1": "3581565a91c646bcadc8f804fdd4e0fd8a5c5ab1",
+      "size": 846,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/proj-app-lazy-delta.yaml",
+      "git_blob_sha1": "1e8f236d0320bab274b4c3a645419f629dfdb7b6",
+      "size": 1111,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/proj-applied-struct-arg-bad.yaml",
+      "git_blob_sha1": "380a4e3b911eb358cdc6b6c594654d85668e8b6d",
+      "size": 700,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/proj-applied-struct-bad.yaml",
+      "git_blob_sha1": "f3007320ec14ea30571618ab8498712faf10fa9d",
+      "size": 471,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/proj-applied-struct.yaml",
+      "git_blob_sha1": "74740348bb29bf49517ee7a039a2b990c053815f",
+      "size": 1306,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/proj-cheap-struct.yaml",
+      "git_blob_sha1": "b5e1b8b0a5860562008482e72a2f7a24b71ea6be",
+      "size": 1056,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/proj-lazy-struct.yaml",
+      "git_blob_sha1": "fc22f3a12a0ff0b3c66c98abe263a507c9bb844c",
+      "size": 952,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/proj-stuck-struct.yaml",
+      "git_blob_sha1": "fb7509648f37eea5bba3c9b2241775af1cf6c8de",
+      "size": 1157,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/prop-struct-projections.yaml",
+      "git_blob_sha1": "1f7c103e2708e9080fa60d0376e27b068c5554e5",
+      "size": 1422,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/refute-cheap-first.yaml",
+      "git_blob_sha1": "0dd04efc32457d9f5934c56477cb13d0cfe874f3",
+      "size": 806,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/refute-cheap-last.yaml",
+      "git_blob_sha1": "0c5591efa85c89b940c5549fe31a88b3ff43cd4a",
+      "size": 491,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/repeated-subproblem.yaml",
+      "git_blob_sha1": "ef576399de1a0bdf1c0ae151cc29d44f01031508",
+      "size": 916,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/shared-subterm.yaml",
+      "git_blob_sha1": "087c88cc8e7d142aed51231c564b48d0104e7def",
+      "size": 886,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/shared-type-let.yaml",
+      "git_blob_sha1": "13f088a3287a64a7c7d74d3846bf2a783f5f2d75",
+      "size": 929,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/shared-type-nested.yaml",
+      "git_blob_sha1": "ad874bc032bc2f866c39acc04207e6ae6e2ab3d9",
+      "size": 872,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/shift-cascade.yaml",
+      "git_blob_sha1": "f4da583780c3a6584024049204ee4bcc48b3a2c2",
+      "size": 1033,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/short-circuit-and-bad.yaml",
+      "git_blob_sha1": "6340fd02a8916250451fecc5497c95bac79a21ee",
+      "size": 522,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/short-circuit-and.yaml",
+      "git_blob_sha1": "fb61a552d631bcd112d88e1c4187b255576e28f0",
+      "size": 1420,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/unfold-before-literal-bad.yaml",
+      "git_blob_sha1": "25da22442567c4fa6f5dbf460a64719144076c8d",
+      "size": 500,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/unfold-before-literal-fallback.yaml",
+      "git_blob_sha1": "cc1905bf7870e19297b70a439997cd15a35da52d",
+      "size": 619,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/unfold-before-literal.yaml",
+      "git_blob_sha1": "87250e8b8a682b1e7ecfcf419ce9581f20a33039",
+      "size": 1045,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/unit-like-eta-fail.yaml",
+      "git_blob_sha1": "8ff29f2c3e1605941657173794784c90c3f7be27",
+      "size": 1280,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/unit-like-eta-nested.yaml",
+      "git_blob_sha1": "0aa05c4941ff63d6d403619e3a3571aaa7e77192",
+      "size": 809,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/perf/unroll-versus-evaluate.yaml",
+      "git_blob_sha1": "0464b6c6dfe793e902a59575bb5ae784953a5c29",
+      "size": 710,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/reachability.yaml",
+      "git_blob_sha1": "d37c6ece9c370acb04857eabf80cf8e69933197b",
+      "size": 1792,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/renovation.yaml",
+      "git_blob_sha1": "44aae80c300ad54a8ecd97877fba110f51db348c",
+      "size": 1461,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/std.yaml",
+      "git_blob_sha1": "3fb5ecdd1616f859cc43060b7c63e0a55ea35cd1",
+      "size": 561,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/tutorial.yaml",
+      "git_blob_sha1": "dcd8123a4627057cb1dc2ecb9a16c1dcc7adae2c",
+      "size": 348,
+      "mode": "100644"
+    }
+  ]
+}
