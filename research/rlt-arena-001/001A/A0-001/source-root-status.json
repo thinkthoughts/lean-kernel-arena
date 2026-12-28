@@ -1,0 +1,86 @@
+[
+  {
+    "repo": "Arrow7000/reachability",
+    "rev": "d822b1c70b4a6ec858b54ee51f12b0cb30628982",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 2,
+    "api_returned_sha": "d822b1c70b4a6ec858b54ee51f12b0cb30628982"
+  },
+  {
+    "repo": "cedar-policy/cedar-spec",
+    "rev": "326d93c24490c90607a3e257318e9c6a049c8116",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 3,
+    "api_returned_sha": "326d93c24490c90607a3e257318e9c6a049c8116"
+  },
+  {
+    "repo": "gonercat/soulgem",
+    "rev": "31be91f38ef539481fae63c11d6402224c9e0091",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 2,
+    "api_returned_sha": "31be91f38ef539481fae63c11d6402224c9e0091"
+  },
+  {
+    "repo": "intgrah/sokonanoda",
+    "rev": "273cf2a279ca21e1800efc2bfa458030eae07bf5",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 1,
+    "api_returned_sha": "273cf2a279ca21e1800efc2bfa458030eae07bf5"
+  },
+  {
+    "repo": "leanprover-community/mathlib4",
+    "rev": "59eeb892afd065d2c2235b764388c2ea2f47e00b",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 2,
+    "api_returned_sha": "59eeb892afd065d2c2235b764388c2ea2f47e00b"
+  },
+  {
+    "repo": "leanprover/con-leche",
+    "rev": "2605918cd2ebcb897eb357b29d3a3b7f8298a31e",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 17,
+    "api_returned_sha": "2605918cd2ebcb897eb357b29d3a3b7f8298a31e"
+  },
+  {
+    "repo": "leanprover/con-leche",
+    "rev": "2899d8c104009e09bc8eca475e1e6467fdf9aa24",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 17,
+    "api_returned_sha": "2899d8c104009e09bc8eca475e1e6467fdf9aa24"
+  },
+  {
+    "repo": "leanprover/cslib",
+    "rev": "8279282593a9c0903f6632ff173309b06808747f",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 2,
+    "api_returned_sha": "8279282593a9c0903f6632ff173309b06808747f"
+  },
+  {
+    "repo": "leanprover/doppio",
+    "rev": "83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 4,
+    "api_returned_sha": "83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47"
+  },
+  {
+    "repo": "leanprover/lean4",
+    "rev": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 72,
+    "api_returned_sha": "4b0b4e960f459d46bcc702df65fcda065cba602f"
+  },
+  {
+    "repo": "openai/NavierStokesAndEuler",
+    "rev": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 2,
+    "api_returned_sha": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd"
+  },
+  {
+    "repo": "zksecurity/leap",
+    "rev": "a21634ceae28f243e55c3d7245620016b5c67509",
+    "status": "ROOT_TREE_OBSERVED",
+    "candidate_count": 24,
+    "api_returned_sha": "a21634ceae28f243e55c3d7245620016b5c67509"
+  }
+]

@@ -1,0 +1,341 @@
+{
+  "checker_config_field_matches": 42,
+  "checker_definitions": 42,
+  "cohort_cells": 3084,
+  "cohort_published_status": {
+    "con-leche": {
+      "accepted": 273,
+      "declined": 12,
+      "rejected": 229
+    },
+    "doppio": {
+      "accepted": 273,
+      "declined": 12,
+      "rejected": 229
+    },
+    "leap-kernel": {
+      "accepted": 264,
+      "declined": 10,
+      "rejected": 238,
+      "timeout": 2
+    },
+    "official": {
+      "accepted": 265,
+      "declined": 31,
+      "rejected": 217,
+      "timeout": 1
+    },
+    "sokonanoda": {
+      "accepted": 272,
+      "declined": 30,
+      "rejected": 211,
+      "timeout": 1
+    },
+    "soulgem": {
+      "accepted": 272,
+      "declined": 4,
+      "rejected": 238
+    }
+  },
+  "cohort_run_ids": {
+    "con-leche": [
+      "52151763506"
+    ],
+    "doppio": [
+      "51665606787"
+    ],
+    "leap-kernel": [
+      "52012808684"
+    ],
+    "official": [
+      "50504251074",
+      "50509705183",
+      "50540657127",
+      "50675807561",
+      "50803113084",
+      "50915811970",
+      "51120156021",
+      "51172384530",
+      "51191916787",
+      "51301042256",
+      "51665606787"
+    ],
+    "sokonanoda": [
+      "52151763506"
+    ],
+    "soulgem": [
+      "52256461029"
+    ]
+  },
+  "cohort_source_hash_mismatches": [],
+  "disposition": {
+    "LARGE_DEFERRED": 10,
+    "LOCKED_ARCHIVE": 492,
+    "LOCKED_SOURCE": 6,
+    "MISSING_GENERATED_BYTES": 6
+  },
+  "expanded_tests": 514,
+  "expected": {
+    "accept": 268,
+    "either": 12,
+    "reject": 234
+  },
+  "label_source": {
+    "published_expansion_metadata_requires_independent_generator_review": 307,
+    "source_yaml": 207
+  },
+  "large": [
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.1.0",
+      "lean_githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "lean_version": "4.36.0",
+      "name": "cedar",
+      "sha256": "787b0e0790186f14f79f450896650fe120cd64efcdb4ca9220667612519f0a79",
+      "size": 904722064,
+      "source_hash16": "f537f449eb4fc64a",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/cedar.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.1.0",
+      "lean_githash": "8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+      "lean_version": "4.37.0",
+      "name": "con-leche",
+      "sha256": "18657ec210a349c4d817057beba0a827c10dcb23c500e79787fa3f1cf4e5c468",
+      "size": 734515488,
+      "source_hash16": "3a82bbb389fe9797",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/con-leche.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "cslib",
+      "sha256": "03c6643aae0ba149177f915b34af6e0b2acfbd8c2e0df77b2259b10a56f889ce",
+      "size": 2754425971,
+      "source_hash16": "e1df51b30af84114",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/cslib.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "init",
+      "sha256": "08ba5bcf28eed731b5861392c6e13b1a35f1ffef94d1f1872230b3f895636883",
+      "size": 396791172,
+      "source_hash16": "bc4f4fb2d845762d",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/init.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "mathlib",
+      "sha256": "69b9d2463f562f5aef126a74b64629fe55922370edccbbf00540c9c25a46c290",
+      "size": 6744548877,
+      "source_hash16": "f436121c567883fc",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/mathlib.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.1.0",
+      "lean_githash": "6a10ac8c22beadecabdbb0919c2b50214762f91d",
+      "lean_version": "4.34.0-rc2",
+      "name": "navier-stokes-euler",
+      "sha256": "632943fca6795d48bc13e703aabfaef39931f9445f1275d2150a44f4de7b55e6",
+      "size": 1559685706,
+      "source_hash16": "9708491dcb6c6e9d",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/navier-stokes-euler.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "perf/grind-ring-5",
+      "sha256": "b6a31d8cae4815d29f210749345ed17c38d7adc0c16803a7d97697e2f98e2000",
+      "size": 14289861,
+      "source_hash16": "ecc94b5045fec0fe",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/perf/grind-ring-5.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "perf/unit-like-eta-fail",
+      "sha256": "da21444ddfc764620273ca49ffe17e8f6b30280e4f86c20f2b7b2b363272be37",
+      "size": 11075873,
+      "source_hash16": "cb5dd8ea5c49e037",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/perf/unit-like-eta-fail.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.1.0",
+      "lean_githash": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "lean_version": "4.34.1",
+      "name": "reachability",
+      "sha256": "31d06d90f2cd6037bb03f98c771304b0530132be514ea1c63b31f3c975fda065",
+      "size": 19031110,
+      "source_hash16": "14443d2caf12e64c",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/reachability.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "accept",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "std",
+      "sha256": "8eb5251da0805458e36a54e08f2f44404dbe969809aa1dee4bdb1029c7bd1b59",
+      "size": 699427631,
+      "source_hash16": "5b881c46e9be31ac",
+      "status": "LARGE_DEFERRED",
+      "yaml_file": "tests/std.yaml"
+    }
+  ],
+  "locked_bytes": 86595155,
+  "missing": [
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "either",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "corner-cases/nested-arg-under-var-head",
+      "sha256": "c51e1cb0a60fbfcfb1d80f4de6a5e6d8e911364f219aa8b3f2da975ae35ac701",
+      "size": 11593,
+      "source_hash16": "4ca0f217c46dca2c",
+      "status": "MISSING_GENERATED_BYTES",
+      "yaml_file": "tests/corner-cases/nested-arg-under-var-head.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "either",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "corner-cases/nested-duplicate-aux",
+      "sha256": "832ada1b63262ec94e74831592ed8de7d874f05c0ae29bae4fe29b3bfb0c38c7",
+      "size": 42126,
+      "source_hash16": "61403c25d86766cb",
+      "status": "MISSING_GENERATED_BYTES",
+      "yaml_file": "tests/corner-cases/nested-duplicate-aux.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "either",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "corner-cases/nested-nonuniform-param",
+      "sha256": "5bb9ae379dc03474f5bb111b1688c272ca56851e8040ea7d95f19ba18ea19ecb",
+      "size": 9710,
+      "source_hash16": "4988ee795cab7e85",
+      "status": "MISSING_GENERATED_BYTES",
+      "yaml_file": "tests/corner-cases/nested-nonuniform-param.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "either",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "corner-cases/nested-redex-aux",
+      "sha256": "0306e767ff739cd2ba5f06a773aceb7565242ba2f0927ea09b38e1f503300ba3",
+      "size": 44564,
+      "source_hash16": "e51e754176896772",
+      "status": "MISSING_GENERATED_BYTES",
+      "yaml_file": "tests/corner-cases/nested-redex-aux.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "either",
+      "expected_provenance": "source_yaml",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "corner-cases/vanishing-occurrence",
+      "sha256": "ec68384ce3122ebac0b86954854fff279ab36c1dd8ea3bcb719d62fa685eb98b",
+      "size": 7602,
+      "source_hash16": "13e02e589f58d065",
+      "status": "MISSING_GENERATED_BYTES",
+      "yaml_file": "tests/corner-cases/vanishing-occurrence.yaml"
+    },
+    {
+      "byte_location": null,
+      "bytes_verified": false,
+      "expected": "either",
+      "expected_provenance": "published_expansion_metadata_requires_independent_generator_review",
+      "lean4export_version": "3.2.0",
+      "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+      "lean_version": "4.38.0-rc1",
+      "name": "renovation/105_NPImpTree",
+      "sha256": "c8fb55f10aea1019213afd0fc03d485d2738216f69a570d2ab72543dd5ff92a3",
+      "size": 5601,
+      "source_hash16": "ec26af6fe40a88df",
+      "status": "MISSING_GENERATED_BYTES",
+      "yaml_file": "tests/renovation.yaml"
+    }
+  ],
+  "published_cells": 21588,
+  "registered_source_entries_verified": 260,
+  "small_expected": {
+    "accept": 258,
+    "either": 12,
+    "reject": 234
+  },
+  "source_blobs_verified": 553,
+  "test_definitions": 209
+}

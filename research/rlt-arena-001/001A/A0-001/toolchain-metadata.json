@@ -1,0 +1,14 @@
+{
+  "tag": "v4.38.0-rc1",
+  "published_assets": [
+    {
+      "name": "lean-4.38.0-rc1-linux.tar.zst",
+      "size": 684798466,
+      "digest": "sha256:c16c21c370fc7a2ac176bf63413354be151503eaa39f3d888bdd39472a92054c",
+      "browser_download_url": "https://github.com/leanprover/lean4/releases/download/v4.38.0-rc1/lean-4.38.0-rc1-linux.tar.zst"
+    }
+  ],
+  "verified_download": false,
+  "doppio_release_binary_sha256": "ad803a392c206e5ace44983dac0fac5e2b6b59371b280e47b41e69c58fa17bfa",
+  "doppio_executed": false
+}

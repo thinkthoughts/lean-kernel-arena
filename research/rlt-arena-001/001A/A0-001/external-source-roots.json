@@ -1,0 +1,125 @@
+{
+  "checkers": {
+    "checkers/con-leche.yaml": {
+      "build": "lake build con-leche",
+      "ref": "master",
+      "rev": "2899d8c104009e09bc8eca475e1e6467fdf9aa24",
+      "run": ".lake/build/bin/con-leche --verified --jobs=8 \"$IN\"",
+      "threads": 8,
+      "url": "https://github.com/leanprover/con-leche"
+    },
+    "checkers/doppio.yaml": {
+      "build": "test -x checker/bin/doppio &&\n  echo 'ad803a392c206e5ace44983dac0fac5e2b6b59371b280e47b41e69c58fa17bfa  checker/bin/doppio' | sha256sum -c -\n",
+      "ref": "release-20261224",
+      "rev": "83734e6c1ea9fd9afcfa489e7d4fb64cebf7ac47",
+      "run": "exec ./checker/bin/doppio \"$IN\"",
+      "threads": 1,
+      "url": "https://github.com/leanprover/doppio"
+    },
+    "checkers/leap-kernel.yaml": {
+      "build": "cd kernel && ./build.sh",
+      "ref": "next-4.38",
+      "rev": "a21634ceae28f243e55c3d7245620016b5c67509",
+      "run": "KERNEL_THREADS=8 kernel/target/release/leap-kernel < \"$IN\"",
+      "threads": 8,
+      "url": "https://github.com/zksecurity/leap"
+    },
+    "checkers/official.yaml": {
+      "build": "echo leanprover/lean4:v4.38.0-rc1 > lean-toolchain\nlean --version\n",
+      "run": "leanchecker --from-export \"$IN\""
+    },
+    "checkers/sokonanoda.yaml": {
+      "build": "RUSTFLAGS=\"-C target-cpu=native\" cargo build --release\n",
+      "ref": "master",
+      "rev": "273cf2a279ca21e1800efc2bfa458030eae07bf5",
+      "run": "target/release/sokonanoda --stdin --nat-extension --string-extension --axiom-allow-all --threads 8 < \"$IN\"\n",
+      "threads": 8,
+      "url": "https://github.com/intgrah/sokonanoda"
+    },
+    "checkers/soulgem.yaml": {
+      "build": "python3 tools/rebuild.py",
+      "ref": "v0.2.5",
+      "rev": "31be91f38ef539481fae63c11d6402224c9e0091",
+      "run": "./.lake/program/soulgem < \"$IN\"",
+      "threads": 8,
+      "url": "https://github.com/gonercat/soulgem"
+    }
+  },
+  "flake_lock": {
+    "nodes": {
+      "nixpkgs": {
+        "locked": {
+          "lastModified": 1797089183,
+          "narHash": "sha256-8pBgmprtVWV3hA7J31K7NwHl9W8G9B27mjrBEAHa/yM=",
+          "owner": "NixOS",
+          "repo": "nixpkgs",
+          "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
+          "type": "github"
+        },
+        "original": {
+          "owner": "NixOS",
+          "ref": "nixos-26.11",
+          "repo": "nixpkgs",
+          "type": "github"
+        }
+      },
+      "root": {
+        "inputs": {
+          "nixpkgs": "nixpkgs"
+        }
+      }
+    },
+    "root": "root",
+    "version": 7
+  },
+  "local_toolchains": {
+    "invalid-utf8/lean-toolchain": "leanprover/lean4:v4.38.0-rc1",
+    "renovation/lean-toolchain": "leanprover/lean4:v4.38.0-rc1",
+    "test-printer/lean-toolchain": "leanprover/lean4:v4.36.0",
+    "tests/lean-toolchain": "leanprover/lean4:v4.38.0-rc1",
+    "tutorial/lean-toolchain": "leanprover/lean4:v4.38.0-rc1"
+  },
+  "tests": {
+    "tests/cedar.yaml": {
+      "module": "Cedar",
+      "pre-build": "shopt -s dotglob && find . -mindepth 1 -maxdepth 1 ! -name cedar-lean -exec rm -rf {} + && mv cedar-lean/* . && rmdir cedar-lean\n",
+      "ref": "main",
+      "rev": "326d93c24490c90607a3e257318e9c6a049c8116",
+      "url": "https://github.com/cedar-policy/cedar-spec/"
+    },
+    "tests/con-leche.yaml": {
+      "module": "ConLeche.MainTheorem",
+      "ref": "master",
+      "rev": "2605918cd2ebcb897eb357b29d3a3b7f8298a31e",
+      "url": "https://github.com/leanprover/con-leche"
+    },
+    "tests/cslib.yaml": {
+      "module": "Cslib",
+      "pre-build": "lake exe cache get",
+      "ref": "main",
+      "rev": "8279282593a9c0903f6632ff173309b06808747f",
+      "url": "https://github.com/leanprover/cslib"
+    },
+    "tests/mathlib.yaml": {
+      "module": "Mathlib",
+      "pre-build": "lake exe cache get",
+      "ref": "v4.38.0-rc1",
+      "rev": "59eeb892afd065d2c2235b764388c2ea2f47e00b",
+      "url": "https://github.com/leanprover-community/mathlib4"
+    },
+    "tests/navier-stokes-euler.yaml": {
+      "module": "NavierStokes.Arena",
+      "pre-build": "lake exe cache get\n# The declarations of interest live in two separate modules, so we join them\n# into one module (below the `NavierStokes.+` library glob) to export.\nprintf 'import NavierStokes.ComparatorSolution\\nimport Euler.Solution\\n' > NavierStokes/Arena.lean\n",
+      "ref": "main",
+      "rev": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+      "url": "https://github.com/openai/NavierStokesAndEuler/"
+    },
+    "tests/reachability.yaml": {
+      "module": "Bench.Arena",
+      "pre-build": "# Add an arena module under the existing Bench.+ library glob. Keep the\n# named proofs here so the test remains self-contained at the pinned release.\ncat > bench/Bench/Arena.lean <<'EOF'\nimport Bench.Graphs\n\nnamespace Bench.Arena\n\nopen Relation\n\nset_option Elab.async false\n\ntheorem path_reachable : TransGen (path 100).Adj 0 99 := by decide +kernel\n\n-- Starting at 1 explores the rest of the path before reporting failure.\ntheorem path_unreachable : ¬TransGen (path 100).Adj 1 0 := by decide +kernel\n\ntheorem grid_reachable : TransGen (grid 10).Adj 0 99 := by decide +kernel\n\ntheorem random_reachable : TransGen (random 100 3 0).Adj 0 99 := by decide +kernel\n\ntheorem dag_reachable : TransGen (dag 300).Adj 0 299 := by decide +kernel\n\ntheorem grid_shortest :\n    (grid 5).shortest 0 24 = some [1, 2, 3, 4, 9, 14, 19] := by decide +kernel\n\nend Bench.Arena\nEOF\n",
+      "ref": "v0.1.2",
+      "rev": "d822b1c70b4a6ec858b54ee51f12b0cb30628982",
+      "url": "https://github.com/Arrow7000/reachability"
+    }
+  }
+}
